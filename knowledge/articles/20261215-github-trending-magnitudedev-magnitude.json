@@ -1,0 +1,18 @@
+{
+  "id": "20261215-github-trending-0009",
+  "title": "magnitudedev/magnitude",
+  "source": "github_trending",
+  "source_url": "https://github.com/magnitudedev/magnitude",
+  "summary": "Magnitude 是一个开源推理引擎，将模型分布到 GPU、RAM 和 SSD 上，让普通 Mac 和 PC 也能运行大模型，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
+  "analysis": {
+    "highlights": "通过 GPU+RAM+SSD 分层卸载来突破显存限制，在普通硬件上跑大模型，与 llama.cpp 等本地推理方案形成互补，对低配设备推理有参考意义。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "inference",
+    "on-device"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0001",
+  "title": "stablyai/orca",
+  "source": "github_trending",
+  "source_url": "https://github.com/stablyai/orca",
+  "summary": "Orca 允许用户复用自己已有的 AI 订阅（如 Claude Code、Grok、Agy、Codex）来运行一支机器人（agent）舰队，支持桌面端、移动端与远程运行时，用于多代理编排与任务自动化。",
+  "analysis": {
+    "highlights": "核心亮点在于『复用既有订阅』跑多代理舰队，无需为每个 agent 单独付费或接入新 API，降低多代理编排的成本门槛；跨桌面/移动/远程三种运行时的设计也让编排场景更灵活。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "agent",
+    "multi-agent",
+    "orchestration",
+    "llm"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

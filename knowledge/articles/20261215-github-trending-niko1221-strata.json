@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0007",
+  "title": "Niko1221/Strata",
+  "source": "github_trending",
+  "source_url": "https://github.com/Niko1221/Strata",
+  "summary": "Strata 让大型 AI 模型能在任意消费级硬件上运行，提供 Windows / Linux / Mac 一键安装；其推理引擎支持 Intel、AMD、Nvidia 和 Apple 全平台硬件。",
+  "analysis": {
+    "highlights": "亮点是跨 Intel/AMD/Nvidia/Apple 的全硬件覆盖与一键安装体验，降低了在普通个人电脑上运行大模型的部署门槛，对本地化推理场景有参考意义。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "inference",
+    "on-device",
+    "hardware"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

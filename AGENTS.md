@@ -45,6 +45,10 @@ ai-knowledge-base/
   "source": "github_trending",
   "source_url": "https://github.com/owner/repo",
   "summary": "AI 生成的中文摘要",
+  "analysis": {
+    "highlights": "该内容的独特价值、创新点或值得关注之处",
+    "relevance_score": 8
+  },
   "tags": ["llm", "agent"],
   "status": "published",
   "published_at": "2024-12-15T10:30:00Z"
@@ -60,6 +64,9 @@ ai-knowledge-base/
 | `source` | string | 是 | 来源：`github_trending` 或 `hacker_news` |
 | `source_url` | string | 是 | 原始链接 |
 | `summary` | string | 是 | AI 生成的中文摘要 |
+| `analysis` | object | 否 | AI 分析结果对象，包含 `highlights` 与 `relevance_score` |
+| `analysis.highlights` | string | 否 | 该内容的独特价值、创新点或值得关注之处 |
+| `analysis.relevance_score` | number | 否 | 分析评分，1-10 之间的整数 |
 | `tags` | string[] | 是 | 标签列表，聚焦 AI/LLM/Agent 领域 |
 | `status` | string | 是 | 条目状态：`draft` / `published` / `archived` |
 | `published_at` | string | 否 | ISO 8601 时间戳 |

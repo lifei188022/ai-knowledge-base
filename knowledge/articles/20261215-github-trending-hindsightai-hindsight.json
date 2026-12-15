@@ -1,0 +1,18 @@
+{
+  "id": "20261215-github-trending-0003",
+  "title": "hindsightai/hindsight",
+  "source": "github_trending",
+  "source_url": "https://github.com/hindsightai/hindsight",
+  "summary": "Hindsight 是一套会学习的智能体记忆（Agent Memory），为 AI Agent 提供可学习、可积累的记忆能力，以提升多轮对话与长期任务的一致性。",
+  "analysis": {
+    "highlights": "瞄准 agent 长期记忆这一关键痛点，强调『可学习、可积累』，区别于简单的上下文缓存，有助于 agent 在长任务中保持状态与知识沉淀，是当前 agent 基础设施的热门方向。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "agent",
+    "memory",
+    "llm"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

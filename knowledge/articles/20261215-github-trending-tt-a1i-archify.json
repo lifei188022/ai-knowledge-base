@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0006",
+  "title": "tt-a1i/archify",
+  "source": "github_trending",
+  "source_url": "https://github.com/tt-a1i/archify",
+  "summary": "Archify 把任意想法、计划或代码库转化为交互式图表或一页式答案，支持 10 种图表类型、架构诊断、故事视频与 PR 走查，并可作为 Claude Code、Codex、Cursor 等工具的 Agent Skill 使用。",
+  "analysis": {
+    "highlights": "亮点是把『代码/计划 → 可视化图表』直接做成编码 Agent 的技能，能让 Agent 输出架构图、PR 走查等结构化视觉结果，弥补 LLM 输出以纯文本为主的短板。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "agent",
+    "visualization",
+    "developer-tools",
+    "llm"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

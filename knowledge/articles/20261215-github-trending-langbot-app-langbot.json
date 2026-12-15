@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0008",
+  "title": "langbot-app/LangBot",
+  "source": "github_trending",
+  "source_url": "https://github.com/langbot-app/LangBot",
+  "summary": "LangBot 是一个让 AI 在对话中干活的 Agent 平台，支持 Workflow、Agent、Knowledge、Plugins，覆盖 Discord、Slack、LINE、Telegram、微信（企业微信/公众号）、飞书、钉钉、QQ 等渠道，并集成 ChatGPT、DeepSeek、Dify、Claude、Gemini、Ollama 等模型。",
+  "analysis": {
+    "highlights": "亮点在于极其广泛的多渠道覆盖（尤其国内微信/飞书/钉钉/QQ）与多模型集成，适合把 Agent 能力快速接入既有 IM 生态，对做对话式助手/客服类应用的团队有落地价值。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "agent",
+    "llm",
+    "chatbot",
+    "workflow"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

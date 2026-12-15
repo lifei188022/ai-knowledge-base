@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0004",
+  "title": "mksglu/context-mode",
+  "source": "github_trending",
+  "source_url": "https://github.com/mksglu/context-mode",
+  "summary": "context-mode 是一个免费的本地插件，把工具输出挡在编码 Agent 的上下文窗口之外，通过沙箱与 SQLite FTS5 检索使上下文字节减少 99%，兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent，且零遥测。",
+  "analysis": {
+    "highlights": "直击编码 Agent 上下文窗口被海量工具输出占满的痛点，宣称可减少 99% 上下文字节并兼容 11 种主流 Agent、零遥测，对日常重度使用编码 Agent 的开发者实用价值明显。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "agent",
+    "context-window",
+    "developer-tools",
+    "llm"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}

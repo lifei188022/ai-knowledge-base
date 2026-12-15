@@ -1,0 +1,72 @@
+[
+  {
+    "title": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "source": "github_trending",
+    "popularity": 184502,
+    "summary": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一支机器人（agent）舰队，支持桌面端、移动端和远程运行时，用于多代理编排与任务自动化。"
+  },
+  {
+    "title": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "source": "github_trending",
+    "popularity": 110601,
+    "summary": "将任何想法、计划或代码库转化为交互式图表或一页式答案，支持 10 种图表类型、架构诊断、故事视频与 PR 走查；可作为 Claude Code、Codex、Cursor 等工具的 Agent Skill。"
+  },
+  {
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "source": "github_trending",
+    "popularity": 84097,
+    "summary": "本地 UI，用于快速运行和训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等多种模型格式。"
+  },
+  {
+    "title": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "source": "github_trending",
+    "popularity": 73469,
+    "summary": "Hindsight：会学习的智能体记忆（Agent Memory），为 AI Agent 提供可学习、可积累的记忆能力，提升多轮与长期任务的一致性。"
+  },
+  {
+    "title": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "source": "github_trending",
+    "popularity": 63849,
+    "summary": "在任意消费级硬件上运行大型 AI 模型，提供 Windows / Linux / Mac 一键安装；Strata 推理引擎支持 Intel、AMD、Nvidia 和 Apple 全部硬件平台。"
+  },
+  {
+    "title": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "github_trending",
+    "popularity": 40735,
+    "summary": "免费的本地插件，把工具输出挡在编码 Agent 的上下文窗口之外，通过沙箱与 SQLite FTS5 检索使上下文字节减少 99%；兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent，零遥测。"
+  },
+  {
+    "title": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "github_trending",
+    "popularity": 24917,
+    "summary": "让 AI 在对话里干活的 Agent 平台，支持 Workflow、Agent、Knowledge、Plugins，覆盖 Discord、Slack、LINE、Telegram、微信（企业微信/公众号）、飞书、钉钉、QQ 等渠道，集成 ChatGPT、DeepSeek、Dify、Claude、Gemini、Ollama 等模型。"
+  },
+  {
+    "title": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "source": "github_trending",
+    "popularity": 23823,
+    "summary": "生成式 UI（Generative UI）的开放标准，为 AI 应用定义可生成、可交互界面的通用规范。"
+  },
+  {
+    "title": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "source": "github_trending",
+    "popularity": 23610,
+    "summary": "吴恩达团队出品的日常办公 AI 桌面应用 + OpenWorker agent harness SDK，本地优先运行，可接入云端或 Ollama 本地模型；具备审批、审计与沙箱等治理设计，用于研究、写作、代码审查等任务。"
+  },
+  {
+    "title": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "source": "github_trending",
+    "popularity": 20015,
+    "summary": "开源推理引擎，将模型分布到 GPU、RAM 和 SSD 上，让普通 Mac 和 PC 也能运行大模型；支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。"
+  }
+]

@@ -1,0 +1,160 @@
+[
+  {
+    "title": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "source": "github_trending",
+    "summary": "Orca 允许用户复用自己已有的 AI 订阅（如 Claude Code、Grok、Agy、Codex）来运行一支机器人（agent）舰队，支持桌面端、移动端与远程运行时，用于多代理编排与任务自动化。",
+    "analysis": {
+      "highlights": "核心亮点在于『复用既有订阅』跑多代理舰队，无需为每个 agent 单独付费或接入新 API，降低多代理编排的成本门槛；跨桌面/移动/远程三种运行时的设计也让编排场景更灵活。",
+      "relevance_score": 7
+    },
+    "tags": [
+      "agent",
+      "multi-agent",
+      "orchestration",
+      "llm"
+    ]
+  },
+  {
+    "title": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "source": "github_trending",
+    "summary": "Archify 把任意想法、计划或代码库转化为交互式图表或一页式答案，支持 10 种图表类型、架构诊断、故事视频与 PR 走查，并可作为 Claude Code、Codex、Cursor 等工具的 Agent Skill 使用。",
+    "analysis": {
+      "highlights": "亮点是把『代码/计划 → 可视化图表』直接做成编码 Agent 的技能，能让 Agent 输出架构图、PR 走查等结构化视觉结果，弥补 LLM 输出以纯文本为主的短板。",
+      "relevance_score": 6
+    },
+    "tags": [
+      "agent",
+      "visualization",
+      "developer-tools",
+      "llm"
+    ]
+  },
+  {
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "source": "github_trending",
+    "summary": "Unsloth 提供本地 UI，用于快速运行和训练 LLM 与扩散模型，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等多种模型格式。",
+    "analysis": {
+      "highlights": "作为成熟的微调/推理工具，Unsloth 覆盖了从 GGUF/MLX 量化到多种前沿模型格式的本地运行与训练，对想低成本跑模型、做微调的开发者有直接实用价值。",
+      "relevance_score": 7
+    },
+    "tags": [
+      "llm",
+      "fine-tuning",
+      "inference",
+      "training"
+    ]
+  },
+  {
+    "title": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "source": "github_trending",
+    "summary": "Hindsight 是一套会学习的智能体记忆（Agent Memory），为 AI Agent 提供可学习、可积累的记忆能力，以提升多轮对话与长期任务的一致性。",
+    "analysis": {
+      "highlights": "瞄准 agent 长期记忆这一关键痛点，强调『可学习、可积累』，区别于简单的上下文缓存，有助于 agent 在长任务中保持状态与知识沉淀，是当前 agent 基础设施的热门方向。",
+      "relevance_score": 7
+    },
+    "tags": [
+      "agent",
+      "memory",
+      "llm"
+    ]
+  },
+  {
+    "title": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "source": "github_trending",
+    "summary": "Strata 让大型 AI 模型能在任意消费级硬件上运行，提供 Windows / Linux / Mac 一键安装；其推理引擎支持 Intel、AMD、Nvidia 和 Apple 全平台硬件。",
+    "analysis": {
+      "highlights": "亮点是跨 Intel/AMD/Nvidia/Apple 的全硬件覆盖与一键安装体验，降低了在普通个人电脑上运行大模型的部署门槛，对本地化推理场景有参考意义。",
+      "relevance_score": 6
+    },
+    "tags": [
+      "llm",
+      "inference",
+      "on-device",
+      "hardware"
+    ]
+  },
+  {
+    "title": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "github_trending",
+    "summary": "context-mode 是一个免费的本地插件，把工具输出挡在编码 Agent 的上下文窗口之外，通过沙箱与 SQLite FTS5 检索使上下文字节减少 99%，兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent，且零遥测。",
+    "analysis": {
+      "highlights": "直击编码 Agent 上下文窗口被海量工具输出占满的痛点，宣称可减少 99% 上下文字节并兼容 11 种主流 Agent、零遥测，对日常重度使用编码 Agent 的开发者实用价值明显。",
+      "relevance_score": 7
+    },
+    "tags": [
+      "agent",
+      "context-window",
+      "developer-tools",
+      "llm"
+    ]
+  },
+  {
+    "title": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "github_trending",
+    "summary": "LangBot 是一个让 AI 在对话中干活的 Agent 平台，支持 Workflow、Agent、Knowledge、Plugins，覆盖 Discord、Slack、LINE、Telegram、微信（企业微信/公众号）、飞书、钉钉、QQ 等渠道，并集成 ChatGPT、DeepSeek、Dify、Claude、Gemini、Ollama 等模型。",
+    "analysis": {
+      "highlights": "亮点在于极其广泛的多渠道覆盖（尤其国内微信/飞书/钉钉/QQ）与多模型集成，适合把 Agent 能力快速接入既有 IM 生态，对做对话式助手/客服类应用的团队有落地价值。",
+      "relevance_score": 6
+    },
+    "tags": [
+      "agent",
+      "llm",
+      "chatbot",
+      "workflow"
+    ]
+  },
+  {
+    "title": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "source": "github_trending",
+    "summary": "OpenUI 是生成式 UI（Generative UI）的开放标准，为 AI 应用定义可生成、可交互界面的通用规范。",
+    "analysis": {
+      "highlights": "尝试把『AI 动态生成界面』标准化，为 agent 输出结构化、可交互 UI 提供统一规范，方向前沿但生态成熟度未知，属于值得关注的早期标准。",
+      "relevance_score": 5
+    },
+    "tags": [
+      "generative-ui",
+      "agent",
+      "llm",
+      "standard"
+    ]
+  },
+  {
+    "title": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "source": "github_trending",
+    "summary": "吴恩达团队出品的日常办公 AI 桌面应用 + OpenWorker agent harness SDK，本地优先运行，可接入云端或 Ollama 本地模型，并具备审批、审计与沙箱等治理设计，面向研究、写作、代码审查等任务。",
+    "analysis": {
+      "highlights": "由吴恩达团队背书，强调『本地优先』与审批/审计/沙箱等企业级治理能力，兼顾了 agent 自动化与安全可控，对关注 agent 治理和隐私的团队有较高参考价值。",
+      "relevance_score": 7
+    },
+    "tags": [
+      "agent",
+      "llm",
+      "sdk",
+      "governance"
+    ]
+  },
+  {
+    "title": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "source": "github_trending",
+    "summary": "Magnitude 是一个开源推理引擎，将模型分布到 GPU、RAM 和 SSD 上，让普通 Mac 和 PC 也能运行大模型，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
+    "analysis": {
+      "highlights": "通过 GPU+RAM+SSD 分层卸载来突破显存限制，在普通硬件上跑大模型，与 llama.cpp 等本地推理方案形成互补，对低配设备推理有参考意义。",
+      "relevance_score": 6
+    },
+    "tags": [
+      "llm",
+      "inference",
+      "on-device"
+    ]
+  }
+]

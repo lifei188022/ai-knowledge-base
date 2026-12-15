@@ -1,0 +1,19 @@
+{
+  "id": "20261215-github-trending-0010",
+  "title": "thesysdev/openui",
+  "source": "github_trending",
+  "source_url": "https://github.com/thesysdev/openui",
+  "summary": "OpenUI 是生成式 UI（Generative UI）的开放标准，为 AI 应用定义可生成、可交互界面的通用规范。",
+  "analysis": {
+    "highlights": "尝试把『AI 动态生成界面』标准化，为 agent 输出结构化、可交互 UI 提供统一规范，方向前沿但生态成熟度未知，属于值得关注的早期标准。",
+    "relevance_score": 5
+  },
+  "tags": [
+    "generative-ui",
+    "agent",
+    "llm",
+    "standard"
+  ],
+  "status": "published",
+  "published_at": "2026-12-15T00:00:00Z"
+}
