@@ -48,8 +48,10 @@ permission:
     "url": "原始链接",
     "source": "github_trending 或 hacker_news",
     "summary": "中文摘要",
-    "highlights": "亮点描述",
-    "score": 8,
+    "analysis": {
+      "highlights": "亮点描述",
+      "relevance_score": 8
+    },
     "tags": ["llm", "agent"]
   }
 ]
@@ -57,7 +59,7 @@ permission:
 
 ## 质量自查清单
 
-- summary 与 highlights 使用中文撰写
-- score 为 1-10 之间的整数
+- summary 与 analysis.highlights 使用中文撰写
+- analysis.relevance_score 为 1-10 之间的整数
 - tags 聚焦 AI/LLM/Agent 领域
 - 不编造信息，摘要与亮点必须基于原始数据

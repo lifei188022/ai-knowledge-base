@@ -35,6 +35,10 @@ permission:
   "source": "github_trending",
   "source_url": "原始链接",
   "summary": "中文摘要",
+  "analysis": {
+    "highlights": "亮点描述",
+    "relevance_score": 8
+  },
   "tags": ["llm", "agent"],
   "status": "published",
   "published_at": "2024-12-15T10:30:00Z"
