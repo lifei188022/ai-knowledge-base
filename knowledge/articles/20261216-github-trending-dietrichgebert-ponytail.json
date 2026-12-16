@@ -1,0 +1,22 @@
+{
+  "id": "20261216-github-trending-0019",
+  "title": "DietrichGebert/ponytail",
+  "source": "github_trending",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "summary": "一个让 AI 编程代理遵循 YAGNI 原则、少写代码的提示词/技能插件，适用于 Claude Code 与 Cursor。",
+  "analysis": {
+    "highlights": "以“最懒资深开发者”人设引导代理避免过度设计；提供 agent-skills、Claude Code 插件与 Cursor 规则等集成形式；核心主张是最佳代码是没写的代码。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "prompt-engineering",
+    "claude-code",
+    "cursor-rules",
+    "developer-tools",
+    "yagni"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T12:39:35Z"
+}

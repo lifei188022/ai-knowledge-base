@@ -1,0 +1,20 @@
+{
+  "id": "20261216-github-trending-0016",
+  "title": "affaan-m/ECC",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "summary": "ECC 是面向 Claude Code、Codex、Cursor 等编码代理的 harness 性能优化系统，涵盖技能、直觉、记忆、安全与研究优先开发。",
+  "analysis": {
+    "highlights": "为多种 AI 编码代理提供统一的 harness 优化层；包含 skills、instincts、memory、security 等模块；强调 research-first 开发流程；支持 MCP 与开发者工具生态。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "claude-code",
+    "mcp",
+    "developer-tools"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T12:39:35Z"
+}

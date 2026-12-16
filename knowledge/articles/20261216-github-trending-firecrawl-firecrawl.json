@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0018",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "summary": "Firecrawl 是面向 AI Agent 的网页知识基础设施，可将网页抓取并转换为 Markdown，为 Agent 提供联网与数据检索能力。",
+  "analysis": {
+    "highlights": "支持网页爬取、抓取与搜索，将 HTML 转为 Markdown 便于 LLM 使用；提供 Alexandria 知识库以扩展 Agent 数据来源；覆盖数据提取与 Web 搜索等场景。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "web-scraping",
+    "crawler",
+    "markdown",
+    "data-extraction"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T12:39:35Z"
+}
