@@ -19,12 +19,21 @@ OPENAI_BASE_URL = "https://api.openai.com/v1"
 OPENAI_MODEL = "gpt-4o-mini"
 DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"
 DEEPSEEK_MODEL = "deepseek-chat"
+QWEN_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+QWEN_MODEL = "qwen-plus"
 
 DEFAULT_BASE_URL = os.getenv("LLM_BASE_URL", OPENAI_BASE_URL)
 DEFAULT_MODEL = os.getenv("LLM_MODEL", OPENAI_MODEL)
 MAX_RETRIES = 3
 RETRY_BACKOFF = 2.0
 RETRYABLE_STATUSES = frozenset({429, 500, 502, 503, 504})
+
+# LLM_PROVIDER 取值 -> (API Key 环境变量名, base_url, model)
+_PROVIDER_CONFIG = {
+    "deepseek": ("DEEPSEEK_API_KEY", DEEPSEEK_BASE_URL, DEEPSEEK_MODEL),
+    "qwen": ("QWEN_API_KEY", QWEN_BASE_URL, QWEN_MODEL),
+    "openai": ("OPENAI_API_KEY", OPENAI_BASE_URL, OPENAI_MODEL),
+}
 
 
 class ProviderError(RuntimeError):
@@ -57,9 +66,22 @@ def _resolve_credentials(
     if api_key:
         return api_key, DEFAULT_BASE_URL, DEFAULT_MODEL
 
+    provider = os.getenv("LLM_PROVIDER", "").strip().lower()
+    if provider:
+        if provider not in _PROVIDER_CONFIG:
+            raise ValueError(
+                "无效的 LLM_PROVIDER: %s（可选 deepseek/qwen/openai）" % provider
+            )
+        env_name, default_base, default_model = _PROVIDER_CONFIG[provider]
+        value = os.getenv(env_name)
+        if not value:
+            raise ValueError("LLM_PROVIDER=%s 需要设置 %s" % (provider, env_name))
+        return value, default_base, default_model
+
     candidates = (
         ("LLM_API_KEY", DEFAULT_BASE_URL, DEFAULT_MODEL),
         ("DEEPSEEK_API_KEY", DEEPSEEK_BASE_URL, DEEPSEEK_MODEL),
+        ("QWEN_API_KEY", QWEN_BASE_URL, QWEN_MODEL),
         ("OPENAI_API_KEY", OPENAI_BASE_URL, OPENAI_MODEL),
     )
     for env_name, default_base, default_model in candidates:
@@ -68,7 +90,8 @@ def _resolve_credentials(
             return value, default_base, default_model
 
     raise ValueError(
-        "缺少 API Key：请设置 LLM_API_KEY / DEEPSEEK_API_KEY / OPENAI_API_KEY"
+        "缺少 API Key：请设置 LLM_API_KEY / DEEPSEEK_API_KEY / "
+        "QWEN_API_KEY / OPENAI_API_KEY"
     )
 
 
@@ -80,12 +103,13 @@ def create_provider(
     """创建 LLM provider 配置。
 
     Args:
-        api_key: API 密钥，缺省时按优先级读取环境变量 ``LLM_API_KEY``、
-            ``DEEPSEEK_API_KEY``、``OPENAI_API_KEY``。
+        api_key: API 密钥，缺省时先按 ``LLM_PROVIDER`` 选择 provider，
+            否则按优先级读取 ``LLM_API_KEY``、``DEEPSEEK_API_KEY``、
+            ``QWEN_API_KEY``、``OPENAI_API_KEY``。
         base_url: 接口基地址，缺省时读取 ``LLM_BASE_URL`` /
-            ``DEEPSEEK_BASE_URL``，最后回退到 provider 默认值。
-        model: 模型名，缺省时读取 ``LLM_MODEL`` / ``DEEPSEEK_MODEL``，
-            最后回退到 provider 默认值。
+            ``DEEPSEEK_BASE_URL`` / ``QWEN_BASE_URL``，最后回退到 provider 默认值。
+        model: 模型名，缺省时读取 ``LLM_MODEL`` / ``DEEPSEEK_MODEL`` /
+            ``QWEN_MODEL``，最后回退到 provider 默认值。
 
     Returns:
         配置好的 :class:`Provider` 对象。
@@ -98,12 +122,14 @@ def create_provider(
         base_url
         or os.getenv("LLM_BASE_URL")
         or os.getenv("DEEPSEEK_BASE_URL")
+        or os.getenv("QWEN_BASE_URL")
         or default_base
     )
     resolved_model = (
         model
         or os.getenv("LLM_MODEL")
         or os.getenv("DEEPSEEK_MODEL")
+        or os.getenv("QWEN_MODEL")
         or default_model
     )
     return Provider(
