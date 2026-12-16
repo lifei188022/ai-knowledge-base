@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0009",
+  "title": "EschatiaLabs/localdive",
+  "source": "github_trending",
+  "source_url": "https://github.com/EschatiaLabs/localdive",
+  "summary": "完全本地、免费开源的 Skydive 替代，音频+视觉跨 Mac/Windows/Linux 操控电脑，支持本地语音问答，强调隐私与离线运行，兼容 local-llm 与 MCP。",
+  "analysis": {
+    "highlights": "本地化、隐私优先的 Skydive 替代：音频+视觉操控电脑，采用决策模型 + Deixis 点击 + 本地语音问答，跨三平台且支持 local-llm 与 MCP、离线运行；248 star 属早期，功能与生态待验证。",
+    "relevance_score": 6
+  },
+  "tags": ["computer-use", "gui-agent", "local-llm", "voice-control", "mcp"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

@@ -1,0 +1,127 @@
+{
+  "source": "github_trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-16T11:45:00Z",
+  "items": [
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "freefall 是 OpenAI Skydive 的开源替代品，一款 macOS 语音+屏幕 Agent，可接入任意模型实现「说话即点击」的电脑操控；上线一周即斩获上万 star，是语音操控电脑方向的现象级项目。",
+      "stars": 12998,
+      "language": "Python",
+      "topics": ["ai-agent", "llm", "mcp", "computer-use", "voice-assistant"]
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "summary": "omega 是面向长期运行、自我改进的自主 AI Agent 与 Agent 团队的新一代开源框架（Apache-2.0）；以多智能体协同与自我进化能力受到关注。",
+      "stars": 1081,
+      "language": "TypeScript",
+      "topics": ["agent-framework", "ai-agents", "multi-agent", "mcp", "autonomous-agents"]
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "summary": "nb3-pixel-character-craft 是基于 Nano Banana 3 的 Agent Skill，用于生成真正的像素级 2D 游戏角色精灵图（12 套风格 + CC0 骨骼模板 + 无损网格提取）；展示了图像生成模型与游戏开发工作流结合的实用 Agent 技能。",
+      "stars": 881,
+      "language": "Python",
+      "topics": ["agent-skill", "pixel-art", "gamedev", "nano-banana-3"]
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "summary": "GeminiDock 把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity/Codex/Claude Code/Cursor 直接调用；是把闭源桌面 AI 产品变成可编程子代理的巧妙桥接。",
+      "stars": 822,
+      "language": "Python",
+      "topics": ["mcp", "gemini", "subagent", "ai-coding", "macos"]
+    },
+    {
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "summary": "prompt-and-agent-engineering 是一本关于提示工程与 Agentic 软件开发的实用指南，涵盖提示词编写与评估、用规格说明和代码评审驱动编码 Agent；系统化填补了「如何可靠地指挥编码 Agent」的知识空白。",
+      "stars": 817,
+      "language": "Python",
+      "topics": ["prompt-engineering", "agent-skills", "agentic-coding", "llm-evaluation"]
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "summary": "Plumb 是面向闭源自托管软件的自主多智能体 0-day 漏洞研究系统，具备真实部署、实时 RCE 验证与完整推理轨迹；代表了 LLM 多智能体在安全研究前沿的应用。",
+      "stars": 739,
+      "language": "Python",
+      "topics": ["llm-agents", "multi-agent", "ai-security", "vulnerability-research"]
+    },
+    {
+      "name": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "summary": "agx 将 Gemini Web Agent 桥接到 Antigravity 子代理，结合 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI，可翻倍 Antigravity/Gemini 配额；是社区玩转 Gemini 配额与子代理的热门工具。",
+      "stars": 679,
+      "language": "Python",
+      "topics": ["gemini", "mcp-server", "subagents", "vertex-ai", "antigravity"]
+    },
+    {
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "summary": "droidpod 把闲置 Android 手机变成远程 MCP 服务器，一个 APK 无需 PC/root 即可让 AI Agent 操控真实手机；为「给 Agent 一台真机」提供了极低成本方案。",
+      "stars": 420,
+      "language": "Java",
+      "topics": ["mcp-server", "ai-agent", "android", "self-hosted"]
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "summary": "localdive 是完全本地、免费开源的 Skydive 替代品，用音频+视觉在 Mac/Windows/Linux 上实现电脑操控，决策模型+Deixis 点击+本地语音问答；强调隐私与离线运行。",
+      "stars": 248,
+      "language": "Python",
+      "topics": ["computer-use", "gui-agent", "local-llm", "voice-control", "mcp"]
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "summary": "DeskDive 是仅 16MB 的 Rust 开源 Skydive 替代品，<6ms 屏幕捕获，支持 DeepSeek/Gemini Live/Ollama 等任意模型 + stdio MCP；以极致轻量与低延迟著称。",
+      "stars": 230,
+      "language": "Rust",
+      "topics": ["computer-use", "desktop-agent", "mcp", "rust", "skydive-alternative"]
+    },
+    {
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "summary": "local-llm-chat-ui 是便携式 Windows 可执行文件，选择 .gguf 文件即可在 localhost 打开浏览器聊天 UI，无需安装、无需云端、无需 API key；把本地 GGUF 模型聊天门槛降到最低。",
+      "stars": 225,
+      "language": "CMake",
+      "topics": ["llm", "local-ai", "gguf", "chatbot"]
+    },
+    {
+      "name": "hg552/magpie-armor",
+      "url": "https://github.com/hg552/magpie-armor",
+      "summary": "magpie-armor 是面向 magpie/OpenCode 的提示词加固、拒绝重试与可选 best-of-N 提供商插件；聚焦提示注入防护与对齐绕过，是 LLM 安全方向的实用插件。",
+      "stars": 210,
+      "language": "JavaScript",
+      "topics": ["llm-security", "prompt-injection", "opencode-plugin", "prompt-armor"]
+    },
+    {
+      "name": "openwaka/openwaka",
+      "url": "https://github.com/openwaka/openwaka",
+      "summary": "openwaka 是开源的「AI 员工」，不是聊天机器人而是可雇佣的数字员工，支持 Slack/Telegram/WhatsApp 等渠道；对标 Viktor，主打自主干活的 AI coworker。",
+      "stars": 160,
+      "language": "TypeScript",
+      "topics": ["ai-agent", "ai-coworker", "mcp", "self-hosted"]
+    },
+    {
+      "name": "TianyuCodings/NanoSkydive",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "summary": "NanoSkydive 是极简版 Skydive，用两个现成视觉模型和一个小循环驱动桌面、网页或机械臂，约 900 行代码、无 App、无需训练；展示了「小模型驱动 GUI Agent」的极简实现。",
+      "stars": 109,
+      "language": "Python",
+      "topics": ["computer-use", "vision-language-model", "gui-agent", "python"]
+    },
+    {
+      "name": "bimproxy/bimproxy-mcp",
+      "url": "https://github.com/bimproxy/bimproxy-mcp",
+      "summary": "bimproxy-mcp 是开源的 Revit MCP 服务器，把 Claude 等 AI 助手接入 Autodesk Revit 来读取、建模和出文档，默认匿名化；是 MCP 落地建筑 BIM 领域的代表项目。",
+      "stars": 97,
+      "language": "C#",
+      "topics": ["mcp-server", "ai-agents", "bim", "claude", "revit"]
+    }
+  ]
+}

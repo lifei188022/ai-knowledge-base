@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0012",
+  "title": "hg552/magpie-armor",
+  "source": "github_trending",
+  "source_url": "https://github.com/hg552/magpie-armor",
+  "summary": "面向 magpie/OpenCode 的插件，提供提示词加固、拒绝重试与可选 best-of-N 提供商能力，聚焦提示注入防护与对齐绕过（prompt-armor），JavaScript 实现。",
+  "analysis": {
+    "highlights": "针对 LLM 提示注入/对齐绕过这一真实风险提供开箱即用插件：面向 magpie/OpenCode 提供提示词加固、拒绝重试与可选 best-of-N 提供商能力；作用面限于 OpenCode 生态，但实用价值明确。",
+    "relevance_score": 6
+  },
+  "tags": ["llm-security", "prompt-injection", "opencode-plugin", "prompt-armor"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

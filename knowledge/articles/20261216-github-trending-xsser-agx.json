@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0007",
+  "title": "xsser/agx",
+  "source": "github_trending",
+  "source_url": "https://github.com/xsser/agx",
+  "summary": "将 Gemini Web Agent 桥接为 Antigravity 子代理，结合 Tailscale HTTPS MCP server、Vertex AI SDK 与终端 TUI，宣称可翻倍 Antigravity/Gemini 配额。",
+  "analysis": {
+    "highlights": "社区玩转 Gemini 配额与子代理的实用技巧：把 Gemini Web Agent 桥接为 Antigravity subagent，结合 Tailscale HTTPS MCP 与 Vertex AI SDK，附终端 TUI，宣称可翻倍配额；偏工具技巧性质，非底层能力突破，参考意义中等。",
+    "relevance_score": 6
+  },
+  "tags": ["gemini", "mcp-server", "subagent", "vertex-ai", "antigravity"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

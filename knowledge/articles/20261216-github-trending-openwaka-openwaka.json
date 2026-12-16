@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0013",
+  "title": "openwaka/openwaka",
+  "source": "github_trending",
+  "source_url": "https://github.com/openwaka/openwaka",
+  "summary": "开源『AI 员工』而非聊天机器人，支持 Slack/Telegram/WhatsApp 等多渠道接入，对标 Viktor，主打自主干活的 AI coworker，支持 MCP 与自托管。",
+  "analysis": {
+    "highlights": "『AI coworker / 数字员工』的产品化方向：定位为可雇佣的 AI 员工而非聊天机器人，TypeScript 实现，支持 Slack/Telegram/WhatsApp 多渠道、MCP 与自托管，对标 Viktor；160 star 早期阶段，落地深度待观察。",
+    "relevance_score": 6
+  },
+  "tags": ["ai-agent", "ai-coworker", "mcp", "self-hosted", "chatbot"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

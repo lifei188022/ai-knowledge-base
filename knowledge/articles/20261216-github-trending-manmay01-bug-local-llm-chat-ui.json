@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0011",
+  "title": "MANMAY01-bug/local-llm-chat-ui",
+  "source": "github_trending",
+  "source_url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+  "summary": "便携式 Windows 可执行文件，选择 .gguf 文件即可在 localhost 打开浏览器聊天 UI，免安装、免云端、免 API key，CMake 构建。",
+  "analysis": {
+    "highlights": "把本地 GGUF 模型聊天门槛降到最低：便携式 Windows 可执行文件、选 .gguf 即用、localhost 浏览器聊天 UI，无需安装/云端/key；功能较简单、偏工具类，对入门用户友好。",
+    "relevance_score": 5
+  },
+  "tags": ["llm", "local-ai", "gguf", "chatbot"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

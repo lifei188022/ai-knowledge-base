@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0005",
+  "title": "O2eg/prompt-and-agent-engineering",
+  "source": "github_trending",
+  "source_url": "https://github.com/O2eg/prompt-and-agent-engineering",
+  "summary": "提示工程与 Agentic 软件开发实用指南，系统覆盖提示词编写与评估（llm-evaluation），提出用规格说明与代码评审驱动编码 Agent 的方法论，并涉及 Agent Skills。",
+  "analysis": {
+    "highlights": "针对编码 Agent 可靠性这一刚需痛点提供系统化方法论：覆盖提示词编写与评估、用规格说明与代码评审驱动 agentic-coding，并涉及 Agent Skills，填补『如何可靠指挥编码 Agent』的知识空白，对一线开发者有明确实用价值。",
+    "relevance_score": 7
+  },
+  "tags": ["prompt-engineering", "agentic-coding", "llm-evaluation", "agent-skills"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

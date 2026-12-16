@@ -1,0 +1,220 @@
+{
+  "source": "github_trending",
+  "skill": "tech-summary",
+  "analyzed_at": "2026-12-16T12:00:00Z",
+  "items": [
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "OpenAI Skydive 头号开源替代，macOS 语音+屏幕 Agent，说话即点击操控电脑，一周 1.3 万 star 现象级项目。",
+      "highlights": [
+        "MIT 许可，Swift/SwiftUI 菜单栏 App + Python brain，macOS 14+ 仅 Apple silicon，Windows/Linux 处于预览",
+        "可接 OpenAI/Anthropic/Gemini/OpenRouter/DeepSeek/Ollama/vLLM 及 ChatGPT 计划（经 Codex CLI）任意模型，无需厂商 SDK",
+        "内置 MCP server（freefall mcp）供 Claude Code/Codex/Cursor 调用；本地 whisper STT 语音不离开本机；快决策模型 + 逐行流式执行命令，实测 736ms 完成五次决策判定",
+        "安全门控默认 Background 模式，发送/删除/付款/凭据前强制确认，Esc 双击即刻停止"
+      ],
+      "score": 9,
+      "score_reason": "以 MIT 开源 + 任意模型兼容 + 本地语音/安全门控，一周 1.3 万 star、2.3k fork，直接挑战 OpenAI Skydive 闭源商业产品，有潜力重塑语音+屏幕 computer-use 方向，属改变格局级。",
+      "tags": ["computer-use", "voice-agent", "gui-agent", "mcp", "llm", "local-llm"]
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "summary": "面向长期运行、自我改进的自主 Agent 与 Agent 团队的新一代开源框架（Apache-2.0），主打多智能体协同与自我进化。",
+      "highlights": [
+        "Apache-2.0 许可的新一代 agent-framework，TypeScript 实现",
+        "定位长期运行、自我改进的 autonomous-agents，支持多智能体协同",
+        "原生支持 MCP 协议，便于工具与子代理互联"
+      ],
+      "score": 7,
+      "score_reason": "自我改进 + 长期运行 Agent 是明确的前沿方向，且开源可复用，对构建自主 Agent 系统的开发者有实用价值；但 1081 star、生态尚早期，需观察实际能力。",
+      "tags": ["agent-framework", "multi-agent", "mcp", "autonomous-agents", "self-improving-agent"]
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "summary": "基于 Nano Banana 3 的 Agent Skill，生成像素级 2D 角色精灵图，含 12 套风格与 CC0 骨骼模板与无损网格提取。",
+      "highlights": [
+        "基于 Nano Banana 3 图像生成模型的 agent-skill，Python 实现",
+        "内置 12 套像素风格 + CC0 授权骨骼模板 + 无损网格提取",
+        "面向 gamedev 工作流，把图像生成模型落地为可复用的游戏美术 Agent 技能"
+      ],
+      "score": 6,
+      "score_reason": "是图像生成模型与游戏开发工作流结合的实用 Agent Skill，但聚焦细分领域（像素角色精灵图），通用参考意义有限，属值得了解。",
+      "tags": ["agent-skill", "image-generation", "gamedev", "pixel-art", "multimodal"]
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "summary": "把 macOS 本机 Gemini.app 变成纯后台零弹窗 CLI 与 MCP 子代理，供 Antigravity/Codex/Claude Code/Cursor 直接调用。",
+      "highlights": [
+        "将 macOS 本机 Gemini.app（任务模式）桥接为纯后台、零弹窗的 CLI 与 MCP 子代理",
+        "可供 Antigravity/Codex/Claude Code/Cursor 等编码 Agent 直接调用",
+        "Python 实现，把闭源桌面 AI 产品变为可编程 subagent"
+      ],
+      "score": 7,
+      "score_reason": "巧妙解决闭源 Gemini.app 的可编程化/后台化，直接扩展现有 AI 编码工具链的模型供给，实用价值明确。",
+      "tags": ["mcp", "subagent", "gemini", "ai-coding", "macos"]
+    },
+    {
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "summary": "提示工程与 Agentic 软件开发实用指南，覆盖提示词编写评估、用规格与代码评审驱动编码 Agent。",
+      "highlights": [
+        "系统化覆盖提示词编写与评估（llm-evaluation）",
+        "提出用规格说明与代码评审驱动 agentic-coding 的方法论",
+        "涉及 Agent Skills，填补「如何可靠指挥编码 Agent」的知识空白"
+      ],
+      "score": 7,
+      "score_reason": "针对编码 Agent 可靠性这一刚需痛点提供系统化方法论，对一线开发者有明确实用价值。",
+      "tags": ["prompt-engineering", "agentic-coding", "llm-evaluation", "agent-skills"]
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "summary": "面向闭源自托管软件的自主多智能体 0-day 漏洞研究系统，真实部署、实时 RCE 验证与完整推理轨迹。",
+      "highlights": [
+        "基于 Codex CLI 的 Apache-2.0 多智能体编排系统，1 个 conductor + 50 个领域专家共 51 个 agent",
+        "真实成果：团队已公开披露 180 条漏洞公告，15 个确认 CVE（4 个厂商 CNA 发布、11 个 MITRE 分配），另有 120+ 待分配",
+        "真实部署先行：在隔离实验环境用容器/VM 部署目标服务并验证进程/端口/协议后再分析，证据绑定 SHA-256 哈希",
+        "独立证伪机制（review_falsifier / review_attack_validator）将误报压至近零，349 段推理轨迹已开源至 Hugging Face"
+      ],
+      "score": 9,
+      "score_reason": "把 LLM 多智能体用于闭源软件自主 0-day 研究并产出 180 漏洞/15 CVE 的真实成果，代表安全研究范式的潜在颠覆；虽属双用途、需严格授权，但技术方向改变格局。",
+      "tags": ["llm-agents", "multi-agent", "ai-security", "vulnerability-research", "rce", "reverse-engineering"]
+    },
+    {
+      "name": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "summary": "将 Gemini Web Agent 桥接为 Antigravity 子代理，结合 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI，可翻倍配额。",
+      "highlights": [
+        "把 Gemini Web Agent 桥接为 Antigravity subagent",
+        "结合 Tailscale HTTPS MCP server 与 Vertex AI SDK，附终端 TUI",
+        "宣称可翻倍 Antigravity/Gemini 配额"
+      ],
+      "score": 6,
+      "score_reason": "是社区玩转 Gemini 配额与子代理的实用技巧，但偏工具/技巧性质，非底层能力突破，参考意义中等。",
+      "tags": ["gemini", "mcp-server", "subagent", "vertex-ai", "antigravity"]
+    },
+    {
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "summary": "把闲置 Android 手机变成远程 MCP 服务器，一个 APK 无需 PC/root 即可让 AI Agent 操控真实手机。",
+      "highlights": [
+        "单个 APK 安装即可运行，无需 PC 或 root 权限",
+        "将闲置 Android 手机变成可自托管的远程 mcp-server",
+        "Java 实现，为「给 Agent 一台真机」提供极低成本方案"
+      ],
+      "score": 6,
+      "score_reason": "以极低成本把真机变成 Agent 可操控的 MCP 设备，思路实用；但覆盖场景偏窄（移动端测试/自动化），属值得了解。",
+      "tags": ["mcp-server", "ai-agent", "android", "self-hosted", "mobile"]
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "summary": "完全本地免费的 Skydive 替代，音频+视觉跨 Mac/Windows/Linux 操控电脑，本地语音问答，强调隐私离线。",
+      "highlights": [
+        "完全本地、免费开源，跨 Mac/Windows/Linux 三平台",
+        "音频+视觉操控电脑，采用决策模型 + Deixis 点击 + 本地语音问答",
+        "支持 local-llm 与 MCP，强调隐私与离线运行"
+      ],
+      "score": 6,
+      "score_reason": "本地化、隐私优先的 Skydive 替代，契合离线/隐私需求；但 248 star 属早期，功能与生态待验证。",
+      "tags": ["computer-use", "gui-agent", "local-llm", "voice-control", "mcp"]
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "summary": "仅 16MB 的 Rust Skydive 替代，<6ms 屏幕捕获，支持 DeepSeek/Gemini Live/Ollama 任意模型与 stdio MCP。",
+      "highlights": [
+        "Rust 实现，二进制仅约 16MB",
+        "屏幕捕获延迟 <6ms",
+        "支持 DeepSeek/Gemini Live/Ollama 等任意模型 + stdio MCP"
+      ],
+      "score": 6,
+      "score_reason": "极致轻量与低延迟的 computer-use 实现，工程指标出色；但 230 star 属早期，模型兼容与生态覆盖有限。",
+      "tags": ["computer-use", "desktop-agent", "mcp", "rust", "local-llm"]
+    },
+    {
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "summary": "便携 Windows 可执行文件，选 .gguf 即在 localhost 开浏览器聊天 UI，免安装免云端免 key。",
+      "highlights": [
+        "便携式 Windows 可执行文件，选择 .gguf 文件即可使用",
+        "在 localhost 打开浏览器聊天 UI，无需安装、无需云端、无需 API key",
+        "CMake 构建，把本地 GGUF 模型聊天门槛降到最低"
+      ],
+      "score": 5,
+      "score_reason": "显著降低本地 GGUF 聊天门槛，对入门用户友好；但功能较简单、偏工具类，技术深度有限，属值得了解。",
+      "tags": ["llm", "local-ai", "gguf", "chatbot"]
+    },
+    {
+      "name": "hg552/magpie-armor",
+      "url": "https://github.com/hg552/magpie-armor",
+      "summary": "面向 magpie/OpenCode 的提示词加固、拒绝重试与可选 best-of-N 提供商插件，聚焦提示注入防护与对齐绕过。",
+      "highlights": [
+        "面向 magpie/OpenCode 的 opencode-plugin，JavaScript 实现",
+        "提供提示词加固、拒绝重试与可选 best-of-N 提供商能力",
+        "聚焦提示注入防护与对齐绕过（prompt-armor）"
+      ],
+      "score": 6,
+      "score_reason": "针对 LLM 提示注入/对齐绕过这一真实风险提供开箱即用插件，实用价值明确，但作用面限于 OpenCode 生态。",
+      "tags": ["llm-security", "prompt-injection", "opencode-plugin", "prompt-armor"]
+    },
+    {
+      "name": "openwaka/openwaka",
+      "url": "https://github.com/openwaka/openwaka",
+      "summary": "开源「AI 员工」而非聊天机器人，支持 Slack/Telegram/WhatsApp 渠道，对标 Viktor，主打自主干活 AI coworker。",
+      "highlights": [
+        "定位为可雇佣的「AI 员工」而非聊天机器人，TypeScript 实现",
+        "支持 Slack/Telegram/WhatsApp 等多渠道接入",
+        "支持 MCP 与自托管，对标 Viktor"
+      ],
+      "score": 6,
+      "score_reason": "「AI coworker / 数字员工」是值得关注的产品化方向，且可自托管；但 160 star、早期阶段，落地深度待观察。",
+      "tags": ["ai-agent", "ai-coworker", "mcp", "self-hosted", "chatbot"]
+    },
+    {
+      "name": "TianyuCodings/NanoSkydive",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "summary": "极简 Skydive，两个现成视觉模型加小循环驱动桌面/网页/机械臂，约 900 行代码、无 App、无需训练。",
+      "highlights": [
+        "仅约 900 行代码、无 App、无需训练",
+        "用两个现成 vision-language-model + 小循环驱动桌面、网页或机械臂",
+        "Python 极简实现 computer-use/GUI Agent"
+      ],
+      "score": 5,
+      "score_reason": "以极小代码量演示小模型驱动 GUI Agent 的极简方案，教学与原型价值高，但工程完整度与生产可用性有限。",
+      "tags": ["computer-use", "gui-agent", "vision-language-model", "python"]
+    },
+    {
+      "name": "bimproxy/bimproxy-mcp",
+      "url": "https://github.com/bimproxy/bimproxy-mcp",
+      "summary": "开源 Revit MCP 服务器，让 Claude 等 AI 接入 Autodesk Revit 读取建模出文档，默认匿名化。",
+      "highlights": [
+        "开源的 Revit mcp-server，C# 实现",
+        "将 Claude 等 AI 助手接入 Autodesk Revit 以读取、建模、出文档",
+        "默认匿名化，兼顾 BIM 数据隐私"
+      ],
+      "score": 6,
+      "score_reason": "是 MCP 落地建筑 BIM 垂直领域的代表性项目，具示范意义；但受众限于 Revit/BIM 用户，通用价值中等。",
+      "tags": ["mcp-server", "ai-agents", "bim", "claude", "revit"]
+    }
+  ],
+  "trends": {
+    "common_themes": [
+      "Computer-Use / 语音+屏幕 GUI Agent 开源替代爆发：freefall、localdive、DeskDive、NanoSkydive 围绕 OpenAI Skydive 形成完整开源替代矩阵，覆盖极致轻量（16MB）、本地隐私、极简教学等多种路线",
+      "MCP 协议成为 Agent 互联事实标准：多数项目（freefall、geminidock、agx、droidpod、localdive、DeskDive、openwaka、bimproxy）以 MCP 桥接模型、子代理与工具",
+      "把闭源桌面/移动 AI 产品桥接为可编程子代理：geminidock、agx、droidpod 将 Gemini.app/Gemini Web/Android 真机变成可被编码 Agent 调用的 subagent",
+      "AI 安全成为独立热点：Plumb（自主 0-day 研究）与 magpie-armor（提示注入防护）分别从攻防两侧推进 LLM 安全",
+      "本地化与自托管诉求增强：localdive、local-llm-chat-ui、droidpod、openwaka 均强调离线/隐私/无需 key 运行"
+    ],
+    "new_concepts": [
+      "语音+视觉的 Computer-Use Agent（说话即点击，任意模型接入）",
+      "可雇佣的 AI 员工 / AI Coworker（非聊天机器人，多 IM 渠道自主干活）",
+      "自主多智能体 0-day 漏洞研究（真实部署 + 实时 RCE 验证 + 独立证伪）",
+      "快决策模型 + 大模型规划的分层执行架构（freefall 的 decision model + planner model）",
+      "闭源桌面 AI 产品的 MCP 子代理化桥接"
+    ]
+  }
+}

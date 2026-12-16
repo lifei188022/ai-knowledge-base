@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0002",
+  "title": "future-agi/omega",
+  "source": "github_trending",
+  "source_url": "https://github.com/future-agi/omega",
+  "summary": "面向长期运行、自我改进的自主 Agent 与 Agent 团队的新一代开源框架（Apache-2.0，TypeScript 实现），主打多智能体协同与自我进化，原生支持 MCP 协议。",
+  "analysis": {
+    "highlights": "定位长期运行、自我改进的 autonomous-agents，Apache-2.0 开源、TypeScript 实现，原生支持 MCP 协议便于工具与子代理互联；自我改进 + 长期运行是明确的前沿方向，但 1081 star、生态尚早期，实际能力有待观察。",
+    "relevance_score": 7
+  },
+  "tags": ["agent-framework", "multi-agent", "mcp", "autonomous-agents", "self-improving-agent"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

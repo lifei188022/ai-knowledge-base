@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0010",
+  "title": "lymvista/DeskDive",
+  "source": "github_trending",
+  "source_url": "https://github.com/lymvista/DeskDive",
+  "summary": "仅约 16MB 的 Rust Skydive 替代，屏幕捕获延迟 <6ms，支持 DeepSeek/Gemini Live/Ollama 等任意模型与 stdio MCP。",
+  "analysis": {
+    "highlights": "极致轻量与低延迟的 computer-use 实现：Rust 实现、二进制仅约 16MB、屏幕捕获延迟 <6ms，支持 DeepSeek/Gemini Live/Ollama 任意模型 + stdio MCP；230 star 属早期，模型兼容与生态覆盖有限。",
+    "relevance_score": 6
+  },
+  "tags": ["computer-use", "desktop-agent", "mcp", "rust", "local-llm"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

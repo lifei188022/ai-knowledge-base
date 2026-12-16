@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0014",
+  "title": "TianyuCodings/NanoSkydive",
+  "source": "github_trending",
+  "source_url": "https://github.com/TianyuCodings/NanoSkydive",
+  "summary": "极简 Skydive，用两个现成视觉模型加小循环驱动桌面、网页或机械臂，约 900 行代码、无 App、无需训练，Python 极简实现 computer-use/GUI Agent。",
+  "analysis": {
+    "highlights": "以极小代码量演示小模型驱动 GUI Agent 的极简方案：约 900 行、无 App、无需训练，两个现成 vision-language-model + 小循环即可驱动桌面/网页/机械臂；教学与原型价值高，工程完整度与生产可用性有限。",
+    "relevance_score": 5
+  },
+  "tags": ["computer-use", "gui-agent", "vision-language-model", "python"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0001",
+  "title": "walidboulanouar/freefall",
+  "source": "github_trending",
+  "source_url": "https://github.com/walidboulanouar/freefall",
+  "summary": "OpenAI Skydive 的头号开源替代，macOS 语音+屏幕 Agent，说话即点击操控电脑，一周 1.3 万 star 的现象级项目。MIT 许可，可接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 等任意模型，内置本地语音识别与安全门控。",
+  "analysis": {
+    "highlights": "以 MIT 开源 + 任意模型兼容 + 本地 whisper 语音 + 安全门控直接挑战 OpenAI Skydive 闭源产品：内置 MCP server 供 Claude Code/Codex/Cursor 调用，快决策模型 + 逐行流式执行实测 736ms 完成五次决策判定，安全门控默认 Background 模式并在敏感操作前强制确认，一周收获 1.3 万 star，有望重塑语音+屏幕 computer-use 方向。",
+    "relevance_score": 9
+  },
+  "tags": ["computer-use", "voice-agent", "gui-agent", "mcp", "llm"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

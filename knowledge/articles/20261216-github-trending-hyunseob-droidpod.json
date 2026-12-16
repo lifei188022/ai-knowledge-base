@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0008",
+  "title": "HyunSeob/droidpod",
+  "source": "github_trending",
+  "source_url": "https://github.com/HyunSeob/droidpod",
+  "summary": "把闲置 Android 手机变成可自托管的远程 MCP 服务器，单个 APK 安装即可，无需 PC 或 root 权限，让 AI Agent 操控真实手机，Java 实现。",
+  "analysis": {
+    "highlights": "以极低成本把真机变成 Agent 可操控的 MCP 设备：单个 APK、无需 PC/root 即可自托管远程 mcp-server，为『给 Agent 一台真机』提供极简方案；场景偏移动端测试/自动化，属值得了解。",
+    "relevance_score": 6
+  },
+  "tags": ["mcp-server", "ai-agent", "android", "self-hosted", "mobile"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

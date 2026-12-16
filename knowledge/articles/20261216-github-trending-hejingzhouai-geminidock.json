@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0004",
+  "title": "hejingzhouai/geminidock",
+  "source": "github_trending",
+  "source_url": "https://github.com/hejingzhouai/geminidock",
+  "summary": "把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity/Codex/Claude Code/Cursor 等编码 Agent 直接调用，Python 实现。",
+  "analysis": {
+    "highlights": "巧妙解决闭源 Gemini.app 的可编程化与后台化：将任务模式桥接为纯后台、零弹窗的 CLI 与 MCP 子代理，把闭源桌面 AI 产品变为可编程 subagent，直接扩展现有 AI 编码工具链的模型供给，实用价值明确。",
+    "relevance_score": 7
+  },
+  "tags": ["mcp", "subagent", "gemini", "ai-coding", "macos"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

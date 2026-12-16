@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0003",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "source": "github_trending",
+  "source_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "summary": "基于 Nano Banana 3 图像生成模型的 Agent Skill，用于生成像素级 2D 角色精灵图，内置 12 套风格、CC0 骨骼模板与无损网格提取，面向游戏开发工作流，Python 实现。",
+  "analysis": {
+    "highlights": "把 Nano Banana 3 图像生成模型落地为可复用的游戏美术 Agent Skill：内置 12 套像素风格 + CC0 授权骨骼模板 + 无损网格提取，聚焦 gamedev 工作流，是图像生成模型与游戏开发结合的实用范例，但细分领域通用参考意义有限。",
+    "relevance_score": 6
+  },
+  "tags": ["agent-skill", "image-generation", "gamedev", "pixel-art", "multimodal"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}

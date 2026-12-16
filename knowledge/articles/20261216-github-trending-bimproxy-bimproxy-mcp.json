@@ -1,0 +1,14 @@
+{
+  "id": "20261216-github-trending-0015",
+  "title": "bimproxy/bimproxy-mcp",
+  "source": "github_trending",
+  "source_url": "https://github.com/bimproxy/bimproxy-mcp",
+  "summary": "开源 Revit MCP 服务器（C# 实现），让 Claude 等 AI 助手接入 Autodesk Revit 读取、建模与出文档，默认匿名化以兼顾 BIM 数据隐私。",
+  "analysis": {
+    "highlights": "MCP 落地建筑 BIM 垂直领域的代表性项目：C# 实现的开源 Revit mcp-server，让 Claude 等 AI 接入 Autodesk Revit 读取/建模/出文档，默认匿名化兼顾隐私；受众限于 Revit/BIM 用户，通用价值中等。",
+    "relevance_score": 6
+  },
+  "tags": ["mcp-server", "ai-agents", "bim", "claude", "revit"],
+  "status": "published",
+  "published_at": "2026-12-16T00:00:00Z"
+}
