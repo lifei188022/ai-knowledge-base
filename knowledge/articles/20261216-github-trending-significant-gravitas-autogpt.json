@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0021",
+  "title": "Significant-Gravitas/AutoGPT",
+  "source": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "summary": "AutoGPT 提供多领域 AI 专家团队，支持托管平台或自托管部署，可接入自有模型。",
+  "analysis": {
+    "highlights": "支持自托管与自有模型接入；覆盖研究、内容、销售、运营等场景；具备 agentic 工作流与 MCP 客户端能力；提供无代码构建与工作流自动化。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "agentic-workflow",
+    "mcp",
+    "workflow-automation",
+    "self-hosted"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

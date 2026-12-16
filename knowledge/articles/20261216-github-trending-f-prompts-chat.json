@@ -1,0 +1,19 @@
+{
+  "id": "20261216-github-trending-0022",
+  "title": "f/prompts.chat",
+  "source": "github_trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "summary": "开源提示词社区平台，支持分享、发现与收藏提示词，可自托管保障隐私。",
+  "analysis": {
+    "highlights": "前身为 Awesome ChatGPT Prompts；免费开源，支持组织自托管实现完全隐私；基于 Next.js 与 TypeScript 构建；覆盖 ChatGPT、Claude、Gemini 等多模型提示词。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "open-source",
+    "self-hosted"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

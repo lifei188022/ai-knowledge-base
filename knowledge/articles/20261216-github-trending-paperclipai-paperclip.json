@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0032",
+  "title": "paperclipai/paperclip",
+  "source": "github_trending",
+  "source_url": "https://github.com/paperclipai/paperclip",
+  "summary": "Paperclip 是开源的多智能体工作管理应用，支持 Claude、Codex 等代理编排与工作流自动化。",
+  "analysis": {
+    "highlights": "开源多智能体编排平台；支持 Claude Code、Codex、MCP 等代理技能与工具集成；提供项目管理和工作流自动化能力；面向 AI 治理与工程化场景。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "multi-agent",
+    "agent-orchestration",
+    "mcp",
+    "workflow-automation"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

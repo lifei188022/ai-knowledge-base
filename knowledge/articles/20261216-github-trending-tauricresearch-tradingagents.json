@@ -1,0 +1,20 @@
+{
+  "id": "20261216-github-trending-0030",
+  "title": "TauricResearch/TradingAgents",
+  "source": "github_trending",
+  "source_url": "https://github.com/TauricResearch/TradingAgents",
+  "summary": "TradingAgents 是一个面向金融研究的多智能体 LLM 框架，用于辅助投资与交易分析。",
+  "analysis": {
+    "highlights": "基于多智能体协作与 LLM 构建金融研究流程，聚焦投资决策与交易分析场景。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "multiagent",
+    "finance",
+    "trading"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

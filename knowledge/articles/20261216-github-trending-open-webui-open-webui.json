@@ -1,0 +1,22 @@
+{
+  "id": "20261216-github-trending-0026",
+  "title": "open-webui/open-webui",
+  "source": "github_trending",
+  "source_url": "https://github.com/open-webui/open-webui",
+  "summary": "Open WebUI 是用户友好的自托管 AI 界面，支持 Ollama、OpenAI API 等多种后端。",
+  "analysis": {
+    "highlights": "支持 Ollama 与 OpenAI API 等多后端；自托管部署；集成 RAG 与 MCP；提供 Web UI 交互界面。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "rag",
+    "ollama",
+    "openai",
+    "self-hosted",
+    "webui"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "20261216-github-trending-0031",
+  "title": "browser-use/browser-use",
+  "source": "github_trending",
+  "source_url": "https://github.com/browser-use/browser-use",
+  "summary": "browser-use 为 AI 智能体提供隐身浏览器基础设施，在 Stealth Bench V2 中以 90.5% 通过率位列 7 个方案第一。",
+  "analysis": {
+    "highlights": "面向 AI 智能体的隐身浏览器基础设施；Stealth Bench V2 通过率 90.5%，7 个方案中排名第一；支持 CDP、Playwright、MCP、云端与远程浏览器、无头浏览器等能力。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "browser-automation",
+    "stealth-browser",
+    "mcp"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

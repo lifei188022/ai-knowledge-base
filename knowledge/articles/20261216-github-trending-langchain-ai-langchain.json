@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0027",
+  "title": "langchain-ai/langchain",
+  "source": "github_trending",
+  "source_url": "https://github.com/langchain-ai/langchain",
+  "summary": "LangChain 是开源智能体工程平台，支持多模型、多智能体与 RAG 应用开发。",
+  "analysis": {
+    "highlights": "开源框架，支持 OpenAI、Anthropic、Gemini 等多模型；提供 LangGraph 多智能体编排、RAG 与 Pydantic 集成，覆盖 Python 与 TypeScript，面向企业级应用。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "framework",
+    "rag",
+    "multiagent",
+    "open-source"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

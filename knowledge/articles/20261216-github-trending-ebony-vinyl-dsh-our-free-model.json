@@ -1,0 +1,22 @@
+{
+  "id": "20261216-github-trending-0034",
+  "title": "Ebony-Vinyl/dsh-our-free-model",
+  "source": "github_trending",
+  "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "summary": "dsh 插件免登录、免 API Key 即可免费不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型。",
+  "analysis": {
+    "highlights": "无需登录、注册或填写 API Key；安装插件即可使用；宣称完全免费且不限量；支持 DeepSeek V4.1 Flash、Kimi K3 等前沿模型；提供 OpenAI 兼容接口；面向 dsh 与 AI Agent 开发场景。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "plugin",
+    "deepseek",
+    "kimi",
+    "openai-compatible",
+    "free-model"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

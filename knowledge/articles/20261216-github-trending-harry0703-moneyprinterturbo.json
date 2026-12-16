@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0028",
+  "title": "harry0703/MoneyPrinterTurbo",
+  "source": "github_trending",
+  "source_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "summary": "基于大模型与自动化工作流，输入主题或关键词即可一键生成高清短视频。",
+  "analysis": {
+    "highlights": "结合LLM生成文案、TTS配音、字幕与FFmpeg视频合成，面向TikTok/YouTube Shorts等竖屏短视频场景，Python实现。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "video-automation",
+    "workflow-automation",
+    "text-to-speech",
+    "ffmpeg"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

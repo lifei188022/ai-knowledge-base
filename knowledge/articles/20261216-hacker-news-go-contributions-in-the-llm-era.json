@@ -1,0 +1,19 @@
+{
+  "id": "20261216-hacker-news-0006",
+  "title": "Go Contributions in the LLM Era",
+  "source": "hacker_news",
+  "source_url": "https://go.dev/blog/llm-era",
+  "summary": "文章讨论 LLM 时代对 Go 语言生态的贡献，聚焦 AI 辅助编程对开源项目的影响。",
+  "analysis": {
+    "highlights": "探讨 LLM 辅助开发如何改变 Go 开源贡献方式，涉及代码生成、审查与社区协作模式。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "go",
+    "open-source",
+    "ai-coding"
+  ],
+  "status": "published",
+  "published_at": "Tue, 15 Dec 2026 14:53:47 +0000"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "20261216-hacker-news-0001",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "source": "hacker_news",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "summary": "文章讨论AI在完整CT报告生成中失败率达81-93%，反思十年前“停止训练放射科医生”的预言。",
+  "analysis": {
+    "highlights": "基于完整CT报告评估，AI失败率81-93%，凸显临床级报告生成与放射科医生替代论之间的差距。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "medical-ai",
+    "radiology",
+    "llm-evaluation",
+    "ct-report"
+  ],
+  "status": "published",
+  "published_at": "Wed, 16 Dec 2026 11:02:32 +0000"
+}

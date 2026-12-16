@@ -1,0 +1,19 @@
+{
+  "id": "20261216-github-trending-0033",
+  "title": "rasbt/LLMs-from-scratch",
+  "source": "github_trending",
+  "source_url": "https://github.com/rasbt/LLMs-from-scratch",
+  "summary": "从零用 PyTorch 逐步实现类 ChatGPT 大语言模型的开源教程项目。",
+  "analysis": {
+    "highlights": "覆盖分词器、注意力机制、预训练、指令微调等完整流程，基于 PyTorch 手写实现，适合学习 LLM 原理。",
+    "relevance_score": 8
+  },
+  "tags": [
+    "llm",
+    "pytorch",
+    "tutorial",
+    "transformer"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

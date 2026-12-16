@@ -1,0 +1,18 @@
+{
+  "id": "20261216-hacker-news-0004",
+  "title": "Way faster lossless compression with LLMs",
+  "source": "hacker_news",
+  "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "summary": "讨论利用大语言模型实现更快的无损压缩方法，聚焦压缩速度与无损性的技术方案。",
+  "analysis": {
+    "highlights": "基于LLM进行无损压缩，强调速度提升；内容为社区评论讨论，未给出具体算法细节或基准数据。",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "compression",
+    "lossless-compression"
+  ],
+  "status": "published",
+  "published_at": "Wed, 16 Dec 2026 01:42:12 +0000"
+}

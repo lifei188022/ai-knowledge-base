@@ -1,0 +1,21 @@
+{
+  "id": "20261216-github-trending-0023",
+  "title": "huggingface/transformers",
+  "source": "github_trending",
+  "source_url": "https://github.com/huggingface/transformers",
+  "summary": "Hugging Face Transformers 是面向文本、视觉、音频及多模态模型的统一模型定义框架，支持推理与训练。",
+  "analysis": {
+    "highlights": "覆盖文本、视觉、音频和多模态；统一支持推理与训练；兼容 PyTorch；集成 DeepSeek、Gemma、GLM、Qwen 等主流模型；提供预训练模型中心与丰富 NLP、语音识别能力。",
+    "relevance_score": 9
+  },
+  "tags": [
+    "llm",
+    "transformer",
+    "multimodal",
+    "pytorch",
+    "model-hub",
+    "nlp"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}

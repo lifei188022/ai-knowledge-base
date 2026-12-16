@@ -1,0 +1,20 @@
+{
+  "id": "20261216-github-trending-0029",
+  "title": "JuliusBrussee/caveman",
+  "source": "github_trending",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "summary": "面向编码代理的技能与本地代理，压缩回答与工具输出以省 token，且原文可恢复。",
+  "analysis": {
+    "highlights": "通过 Skill 与本地代理缩短回答、精简工具输出，降低 token 消耗；所有原始内容均可恢复，兼顾节省与可追溯性。",
+    "relevance_score": 7
+  },
+  "tags": [
+    "llm",
+    "agent",
+    "prompt-engineering",
+    "token-optimization",
+    "claude-code"
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T13:37:22Z"
+}
