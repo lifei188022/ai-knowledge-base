@@ -1,0 +1,18 @@
+{
+  "id": "20261217-hacker-news-0005",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "source": "hacker_news",
+  "source_url": "https://github.com/saadkamal/opensky",
+  "summary": "Opensky 是 OpenAI Skydive 的开源替代方案，提供同类功能。",
+  "analysis": {
+    "highlights": "开源替代 OpenAI Skydive，强调开放性与可自托管",
+    "relevance_score": 6
+  },
+  "tags": [
+    "llm",
+    "open-source",
+    "agent"
+  ],
+  "status": "published",
+  "published_at": "Wed, 16 Dec 2026 15:19:06 +0000"
+}

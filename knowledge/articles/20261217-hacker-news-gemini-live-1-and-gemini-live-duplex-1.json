@@ -1,0 +1,19 @@
+{
+  "id": "20261217-hacker-news-0006",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "source": "hacker_news",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "summary": "介绍 Gemini Live 1 与 Gemini Live Duplex 1 两款实时语音交互模型，正文仅含评论，无实质技术细节。",
+  "analysis": {
+    "highlights": "标题显示为 Gemini Live 系列实时对话模型，区分 Live 1 与 Live Duplex 1 两个版本；描述字段仅为 Comments，未提供架构、延迟、能力等可核实信息。",
+    "relevance_score": 3
+  },
+  "tags": [
+    "gemini",
+    "realtime",
+    "voice",
+    "multimodal"
+  ],
+  "status": "published",
+  "published_at": "Wed, 16 Dec 2026 20:07:25 +0000"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "20261217-hacker-news-0007",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "source": "hacker_news",
+  "source_url": "https://www.allstate.com/serviceupdate",
+  "summary": "Allstate 持续遭受 AI 工具攻击，评论讨论其安全影响。",
+  "analysis": {
+    "highlights": "报道指出 Allstate 几乎持续受到 AI 工具攻击，但未提供具体攻击方式或技术细节。",
+    "relevance_score": 5
+  },
+  "tags": [
+    "ai-security",
+    "attack",
+    "llm"
+  ],
+  "status": "published",
+  "published_at": "Wed, 16 Dec 2026 16:22:03 +0000"
+}

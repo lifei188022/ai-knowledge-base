@@ -1,0 +1,76 @@
+{
+  "source": "hacker_news",
+  "collected_at": "2026-12-17T14:45:46Z",
+  "items": [
+    {
+      "source": "rss",
+      "title": "Thailand to charge $13 entry fee",
+      "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Thu, 17 Dec 2026 13:44:38 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Thu, 17 Dec 2026 09:18:12 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Wed, 16 Dec 2026 23:02:25 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Wed, 16 Dec 2026 16:23:17 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Wed, 16 Dec 2026 15:19:06 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Wed, 16 Dec 2026 20:07:25 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Wed, 16 Dec 2026 16:22:03 +0000"
+    }
+  ]
+}
