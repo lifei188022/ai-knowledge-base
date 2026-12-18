@@ -195,33 +195,30 @@ class CostTracker:
         return input_cost + output_cost
 
     def report(self, provider: str | None = None) -> None:
-        """输出成本报告（通过日志）。
+        """打印成本报告到标准输出。
 
         Args:
             provider: 只报告指定 provider；缺省报告全部 provider 及总成本。
         """
         if provider is not None:
-            self._log_entry(provider)
+            self._print_entry(provider)
             return
         total = 0.0
         for name in sorted(self._usage):
-            self._log_entry(name)
+            self._print_entry(name)
             total += self.estimated_cost(name)
-        logger.info("成本报告：总计 %.6f 元", total)
+        print(f"成本报告：总计 {total:.6f} 元")
 
-    def _log_entry(self, provider: str) -> None:
-        """输出单个 provider 的用量与成本日志。"""
+    def _print_entry(self, provider: str) -> None:
+        """打印单个 provider 的用量与成本。"""
         entry = self._usage.get(provider)
         if not entry:
             return
-        logger.info(
-            "成本报告[%s]：%d 次调用，输入 %d tokens，输出 %d tokens，"
-            "估算成本 %.6f 元",
-            provider,
-            entry["calls"],
-            entry["input_tokens"],
-            entry["output_tokens"],
-            self.estimated_cost(provider),
+        print(
+            f"成本报告[{provider}]：{entry['calls']} 次调用，"
+            f"输入 {entry['input_tokens']} tokens，"
+            f"输出 {entry['output_tokens']} tokens，"
+            f"估算成本 {self.estimated_cost(provider):.6f} 元"
         )
 
 

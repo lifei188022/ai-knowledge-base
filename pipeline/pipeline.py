@@ -405,7 +405,7 @@ def _analyze_item(
 
 def step_analyze(
     items: list[RawItem], dry_run: bool
-) -> list[AnalyzedItem]:
+) -> tuple[list[AnalyzedItem], str | None]:
     """Step 2：分析。调用 LLM 生成摘要、评分与标签。
 
     Args:
@@ -413,7 +413,8 @@ def step_analyze(
         dry_run: 干跑模式，跳过真实 LLM 调用。
 
     Returns:
-        分析后的条目列表。
+        ``(分析后的条目列表, provider 名称)``；干跑模式下 provider 名称为
+        None。
 
     Raises:
         ValueError: 非干跑模式且缺少 API Key。
@@ -421,7 +422,7 @@ def step_analyze(
     provider = None if dry_run else create_provider()
     analyzed = [_analyze_item(item, provider, dry_run) for item in items]
     logger.info("Step 2 分析完成，共 %d 条", len(analyzed))
-    return analyzed
+    return analyzed, None if provider is None else provider.name
 
 
 # ---- Step 3: 整理 ----
@@ -589,11 +590,11 @@ def run_pipeline(
     """
     now = datetime.now(timezone.utc)
     raw_items = step_collect(sources, limit, dry_run)
-    analyzed = step_analyze(raw_items, dry_run)
+    analyzed, provider_name = step_analyze(raw_items, dry_run)
     articles, skipped = step_organize(analyzed, ARTICLES_DIR, now)
     saved_paths = step_save(articles, ARTICLES_DIR, dry_run)
     if not dry_run:
-        tracker.report()
+        tracker.report(provider_name)
     return {
         "collected": len(raw_items),
         "analyzed": len(analyzed),

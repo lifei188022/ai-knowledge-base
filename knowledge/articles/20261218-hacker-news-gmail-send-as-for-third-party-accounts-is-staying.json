@@ -1,0 +1,17 @@
+{
+  "id": "20261218-hacker-news-0001",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "source": "hacker_news",
+  "source_url": "https://support.google.com/mail/answer/17101213?hl=en",
+  "summary": "Gmail 将保留第三方账号的“Send as”功能，用户仍可通过 Gmail 以其他邮箱地址发送邮件。",
+  "analysis": {
+    "highlights": "Gmail 确认保留第三方账号的“Send as”功能，未提供更多技术细节。",
+    "relevance_score": 2
+  },
+  "tags": [
+    "gmail",
+    "email"
+  ],
+  "status": "published",
+  "published_at": "Thu, 17 Dec 2026 06:42:36 +0000"
+}
