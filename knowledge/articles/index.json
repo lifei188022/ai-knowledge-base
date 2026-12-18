@@ -1,17 +1,19 @@
 {
-  "updated_at": "2026-12-18T09:34:31Z",
+  "updated_at": "2026-12-18T09:49:41Z",
   "items": [
     {
       "title": "affaan-m/ECC",
       "source_url": "https://github.com/affaan-m/ECC",
       "tags": [
-        "AI Agent",
+        "AI 编程代理",
+        "代理框架",
         "Claude Code",
         "Codex",
         "Cursor",
         "性能优化",
         "记忆系统",
-        "安全",
+        "安全机制",
+        "技能编排",
         "开发工具"
       ]
     },
@@ -19,22 +21,12 @@
       "title": "firecrawl/firecrawl",
       "source_url": "https://github.com/firecrawl/firecrawl",
       "tags": [
-        "Firecrawl",
-        "AI 智能体",
-        "知识基础设施",
         "网页抓取",
-        "数据接入"
-      ]
-    },
-    {
-      "title": "DietrichGebert/ponytail",
-      "source_url": "https://github.com/DietrichGebert/ponytail",
-      "tags": [
-        "AI Agent",
-        "代码生成",
-        "开发者工具",
-        "极简主义",
-        "提示词工程"
+        "数据采集",
+        "AI 智能体",
+        "知识库",
+        "外部知识接入",
+        "开源工具"
       ]
     },
     {
@@ -43,9 +35,13 @@
       "tags": [
         "Ollama",
         "大语言模型",
-        "本地部署",
-        "模型运行",
-        "开源工具"
+        "本地推理",
+        "模型管理",
+        "开源项目",
+        "命令行工具",
+        "REST API",
+        "Modelfile",
+        "跨平台"
       ]
     },
     {
@@ -53,10 +49,13 @@
       "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
       "tags": [
         "AutoGPT",
-        "AI 智能体",
+        "AI智能体",
         "开源项目",
         "自托管",
-        "自动化工作流"
+        "工作流自动化",
+        "多智能体系统",
+        "任务规划",
+        "工具调用"
       ]
     },
     {
@@ -65,33 +64,46 @@
       "tags": [
         "提示词工程",
         "开源项目",
-        "自托管",
-        "ChatGPT",
-        "社区平台"
+        "大语言模型",
+        "提示词社区",
+        "自托管部署",
+        "数据隐私",
+        "提示词管理"
       ]
     },
     {
       "title": "huggingface/transformers",
       "source_url": "https://github.com/huggingface/transformers",
       "tags": [
-        "Transformers",
         "Hugging Face",
-        "机器学习框架",
+        "Transformers",
+        "深度学习框架",
+        "自然语言处理",
         "多模态",
+        "模型推理",
         "模型训练",
-        "模型推理"
+        "预训练模型",
+        "PyTorch",
+        "TensorFlow",
+        "JAX",
+        "分布式训练"
       ]
     },
     {
       "title": "langgenius/dify",
       "source_url": "https://github.com/langgenius/dify",
       "tags": [
-        "AI应用开发",
+        "AI应用开发平台",
+        "LLM应用开发",
         "Agentic工作流",
         "RAG",
-        "开源平台",
+        "开源软件",
         "自托管部署",
-        "LLM工具链"
+        "LLMOps",
+        "可视化编排",
+        "低代码开发",
+        "插件生态",
+        "可观测性"
       ]
     },
     {
@@ -99,14 +111,18 @@
       "source_url": "https://github.com/Graphify-Labs/graphify",
       "tags": [
         "知识图谱",
-        "代码解析",
-        "AST",
-        "AI 编程助手",
+        "静态代码分析",
+        "AST 解析",
+        "AI 编程助手插件",
         "Claude Code",
         "Cursor",
         "Codex",
         "Gemini CLI",
-        "无向量存储"
+        "本地代码分析",
+        "无向量检索",
+        "可解释推理",
+        "确定性解析",
+        "多源数据建模"
       ]
     },
     {
@@ -122,29 +138,21 @@
         "高并发",
         "系统设计",
         "AI应用开发",
-        "开源项目"
+        "开源项目",
+        "知识体系",
+        "Markdown"
       ]
     },
     {
       "title": "TauricResearch/TradingAgents",
       "source_url": "https://github.com/TauricResearch/TradingAgents",
       "tags": [
-        "AI Agent",
-        "金融科技",
-        "多智能体",
-        "量化研究",
-        "开源项目"
-      ]
-    },
-    {
-      "title": "OpenHands/OpenHands",
-      "source_url": "https://github.com/OpenHands/OpenHands",
-      "tags": [
-        "AI 驱动开发",
-        "AI 编程助手",
-        "智能体",
-        "开源项目",
-        "软件开发自动化"
+        "多智能体系统",
+        "LLM 应用",
+        "金融研究",
+        "量化交易",
+        "开源框架",
+        "智能体编排"
       ]
     },
     {
@@ -152,26 +160,29 @@
       "source_url": "https://github.com/koala73/worldmonitor",
       "tags": [
         "开源项目",
-        "全球情报",
-        "实时仪表盘",
-        "REST API",
-        "MCP服务器",
+        "实时情报",
         "地缘政治",
-        "航运监控",
-        "市场数据",
-        "国家风险"
+        "REST API",
+        "MCP",
+        "风险监控",
+        "仪表盘",
+        "AI 代理集成",
+        "数据可视化",
+        "航运咽喉要道"
       ]
     },
     {
       "title": "datawhalechina/hello-agents",
       "source_url": "https://github.com/datawhalechina/hello-agents",
       "tags": [
+        "AI Agent",
         "智能体",
-        "Agent",
-        "教程",
-        "开源项目",
+        "开源教程",
+        "中文教程",
         "Datawhale",
-        "AI 学习"
+        "入门教程",
+        "实战项目",
+        "代码示例"
       ]
     },
     {
@@ -180,9 +191,11 @@
       "tags": [
         "开源项目",
         "AI视频生成",
-        "视频制作",
-        "智能体",
-        "自动化剪辑"
+        "AI智能体",
+        "多智能体编排",
+        "自动化视频制作",
+        "端到端流水线",
+        "自然语言生成"
       ]
     },
     {
@@ -192,8 +205,13 @@
         "AI Agent",
         "开源项目",
         "团队协作",
-        "聊天集成",
-        "自主智能体"
+        "智能体平台",
+        "多模型接入",
+        "插件与工具调用",
+        "长期记忆",
+        "RAG",
+        "多智能体编排",
+        "自托管部署"
       ]
     },
     {
@@ -202,24 +220,32 @@
       "tags": [
         "开源项目",
         "AI Agent",
-        "SuperAgent",
+        "智能体框架",
         "字节跳动",
         "长时程任务",
         "沙箱",
         "子代理",
-        "工具调用"
+        "记忆模块",
+        "工具调用",
+        "消息网关",
+        "任务分解"
       ]
     },
     {
       "title": "unslothai/unsloth",
       "source_url": "https://github.com/unslothai/unsloth",
       "tags": [
-        "LLM",
-        "本地训练",
+        "大语言模型",
+        "模型微调",
+        "本地推理",
         "扩散模型",
         "GGUF",
         "MLX",
-        "开源项目"
+        "开源项目",
+        "LoRA",
+        "QLoRA",
+        "Triton",
+        "参数高效微调"
       ]
     },
     {
@@ -227,10 +253,11 @@
       "source_url": "https://github.com/obra/superpowers",
       "tags": [
         "AI Agent",
-        "技能框架",
-        "软件开发方法论",
+        "Agent 技能框架",
+        "AI 辅助软件开发",
         "Agentic Workflow",
-        "开源项目"
+        "工作流编排",
+        "提示工程"
       ]
     },
     {
@@ -238,21 +265,28 @@
       "source_url": "https://github.com/n8n-io/n8n",
       "tags": [
         "工作流自动化",
-        "AI",
-        "低代码",
-        "开源",
-        "集成平台"
+        "AI 工作流",
+        "低代码平台",
+        "fair-code 许可",
+        "集成平台",
+        "自托管",
+        "节点编排",
+        "LLM",
+        "Webhook",
+        "可扩展"
       ]
     },
     {
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "tags": [
-        "Stable Diffusion",
         "AI绘画",
+        "图像生成",
+        "Stable Diffusion",
         "Web UI",
         "开源项目",
-        "图像生成"
+        "扩展插件",
+        "API"
       ]
     }
   ]

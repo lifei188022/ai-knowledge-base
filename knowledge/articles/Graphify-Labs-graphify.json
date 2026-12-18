@@ -1,17 +1,21 @@
 {
   "title": "Graphify-Labs/graphify",
   "url": "https://github.com/Graphify-Labs/graphify",
-  "summary": "Graphify-Labs/graphify 是一个将任意代码库及其文档、SQL schema、配置文件和 PDF 转换为可查询知识图谱的工具，提供适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能；它采用本地确定性 AST 解析，每条边都有解释，且不使用向量存储。",
+  "summary": "Graphify 是一个面向 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能，可将任意代码库及其文档、SQL schema、配置文件和 PDF 转换为可查询的知识图谱。其技术亮点包括：采用本地确定性 AST 解析，保证结果可复现且无需上传代码；为图谱中的每条边提供可解释的来源依据，便于追溯推理链路；不依赖向量存储，避免嵌入模型与索引维护开销；支持多语言代码与多种非代码资产（文档、SQL、配置、PDF）统一建模，并可直接在主流 AI 编程助手中以技能形式调用。",
   "tags": [
     "知识图谱",
-    "代码解析",
-    "AST",
-    "AI 编程助手",
+    "静态代码分析",
+    "AST 解析",
+    "AI 编程助手插件",
     "Claude Code",
     "Cursor",
     "Codex",
     "Gemini CLI",
-    "无向量存储"
+    "本地代码分析",
+    "无向量检索",
+    "可解释推理",
+    "确定性解析",
+    "多源数据建模"
   ],
-  "score": 0.72
+  "score": 0.82
 }

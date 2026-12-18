@@ -1,14 +1,19 @@
 {
   "title": "unslothai/unsloth",
   "url": "https://github.com/unslothai/unsloth",
-  "summary": "unslothai/unsloth 是一个用于在本地运行和训练大语言模型及扩散模型的开源项目，支持 GGUF、MLX 格式，并兼容 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等多种模型。",
+  "summary": "unslothai/unsloth 是一个用于在本地运行和训练大语言模型及扩散模型的开源项目，支持 GGUF、MLX 格式，并兼容 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等多种模型。其技术亮点包括：通过自定义 Triton 内核与手写反向传播实现低显存占用、高吞吐的微调，支持 LoRA/QLoRA 等参数高效微调方式，并提供统一的训练与推理接口，可在消费级 GPU 上完成模型微调与本地部署。",
   "tags": [
-    "LLM",
-    "本地训练",
+    "大语言模型",
+    "模型微调",
+    "本地推理",
     "扩散模型",
     "GGUF",
     "MLX",
-    "开源项目"
+    "开源项目",
+    "LoRA",
+    "QLoRA",
+    "Triton",
+    "参数高效微调"
   ],
   "score": 0.82
 }

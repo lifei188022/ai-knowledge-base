@@ -1,13 +1,14 @@
 {
   "title": "firecrawl/firecrawl",
   "url": "https://github.com/firecrawl/firecrawl",
-  "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施项目，旨在让智能体更聪明。它可将智能体连接到互联网，并接入名为 Alexandria 的知识库，以获取网络之外的其他内容。",
+  "summary": "Firecrawl 是面向 AI 智能体的知识基础设施项目，旨在让智能体更聪明。它通过网页抓取与数据连接能力将智能体接入互联网，并接入名为 Alexandria 的知识库，汇集互联网之外的其他各类知识内容，为智能体提供统一、可扩展的外部知识来源。",
   "tags": [
-    "Firecrawl",
-    "AI 智能体",
-    "知识基础设施",
     "网页抓取",
-    "数据接入"
+    "数据采集",
+    "AI 智能体",
+    "知识库",
+    "外部知识接入",
+    "开源工具"
   ],
   "score": 0.72
 }

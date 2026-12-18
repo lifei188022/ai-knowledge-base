@@ -1,14 +1,20 @@
 {
   "title": "huggingface/transformers",
   "url": "https://github.com/huggingface/transformers",
-  "summary": "Hugging Face Transformers 是一个模型定义框架，支持文本、视觉、音频和多模态领域的最先进机器学习模型，可用于推理和训练。",
+  "summary": "Hugging Face Transformers 是一个开源模型定义框架，提供统一的 API 与预训练权重，覆盖文本、视觉、音频和多模态等前沿机器学习模型。其技术亮点包括：基于 PyTorch、TensorFlow 和 JAX 的多后端支持，通过 AutoModel/AutoTokenizer 等自动类实现模型与分词器的即插即用，内置 Pipeline 高层接口简化推理流程，支持 Trainer 与分布式训练（含 DeepSpeed、FSDP）以适配大规模训练，并集成量化、混合精度与设备映射等优化手段，同时兼容 Hugging Face Hub 的模型共享与版本管理，广泛用于推理与训练场景。",
   "tags": [
-    "Transformers",
     "Hugging Face",
-    "机器学习框架",
+    "Transformers",
+    "深度学习框架",
+    "自然语言处理",
     "多模态",
+    "模型推理",
     "模型训练",
-    "模型推理"
+    "预训练模型",
+    "PyTorch",
+    "TensorFlow",
+    "JAX",
+    "分布式训练"
   ],
   "score": 0.95
 }

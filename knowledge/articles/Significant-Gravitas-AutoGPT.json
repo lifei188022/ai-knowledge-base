@@ -1,13 +1,16 @@
 {
   "title": "Significant-Gravitas/AutoGPT",
   "url": "https://github.com/Significant-Gravitas/AutoGPT",
-  "summary": "AutoGPT 是一个开源 AI 智能体项目，提供面向研究、内容、销售和运营等场景的 AI 专家团队能力，支持使用托管平台或基于自有基础设施与模型访问进行自托管部署。",
+  "summary": "AutoGPT 是 Significant-Gravitas 维护的开源 AI 智能体项目，核心亮点在于以“AI 专家团队”形式组织多个智能体协同完成研究、内容创作、销售和运营等任务，支持任务分解、工具调用与自动化工作流编排。项目同时提供托管平台与自托管两种使用方式，用户可在自有基础设施上部署并接入自有模型访问条件，兼顾开箱即用与数据可控性。",
   "tags": [
     "AutoGPT",
-    "AI 智能体",
+    "AI智能体",
     "开源项目",
     "自托管",
-    "自动化工作流"
+    "工作流自动化",
+    "多智能体系统",
+    "任务规划",
+    "工具调用"
   ],
   "score": 0.82
 }

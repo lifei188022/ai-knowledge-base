@@ -1,14 +1,16 @@
 {
   "title": "datawhalechina/hello-agents",
   "url": "https://github.com/datawhalechina/hello-agents",
-  "summary": "Datawhale 开源的中文智能体教程《从零开始构建智能体》，系统讲解智能体（Agent）的基本原理与工程实践，面向希望从零入门并动手构建 AI 智能体的学习者。",
+  "summary": "Datawhale 开源的中文智能体（Agent）教程项目《从零开始构建智能体》，系统讲解智能体的基本原理与实践方法，面向希望从零入门 AI Agent 开发的读者。内容涵盖智能体核心概念、架构设计与动手实践，并配套可运行的代码示例与分章节实践任务，帮助读者从理论到实现逐步掌握智能体开发流程，适合作为中文 AI Agent 入门与实战参考。",
   "tags": [
+    "AI Agent",
     "智能体",
-    "Agent",
-    "教程",
-    "开源项目",
+    "开源教程",
+    "中文教程",
     "Datawhale",
-    "AI 学习"
+    "入门教程",
+    "实战项目",
+    "代码示例"
   ],
   "score": 0.82
 }

@@ -1,13 +1,14 @@
 {
   "title": "TauricResearch/TradingAgents",
   "url": "https://github.com/TauricResearch/TradingAgents",
-  "summary": "TauricResearch 的 TradingAgents 项目，定位为面向金融研究的智能体（Agentic Finance）框架，旨在探索将多智能体技术应用于金融研究与交易分析场景。",
+  "summary": "TauricResearch 的 TradingAgents 是面向智能体化金融研究（Agentic Finance Research）的开源项目，探索将多智能体（Agent）技术应用于金融研究与交易分析场景。项目通过多个分工协作的智能体分别承担信息检索、市场与基本面分析、观点辩论和决策汇总等角色，模拟真实投研团队的工作流程；支持接入大语言模型与外部数据源，以模块化、可扩展的架构实现研究流程编排与结果可追溯，为量化研究与交易策略分析提供可复现的实验框架。",
   "tags": [
-    "AI Agent",
-    "金融科技",
-    "多智能体",
-    "量化研究",
-    "开源项目"
+    "多智能体系统",
+    "LLM 应用",
+    "金融研究",
+    "量化交易",
+    "开源框架",
+    "智能体编排"
   ],
   "score": 0.62
 }

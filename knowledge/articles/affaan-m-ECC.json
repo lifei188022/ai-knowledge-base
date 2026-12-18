@@ -1,15 +1,17 @@
 {
   "title": "affaan-m/ECC",
   "url": "https://github.com/affaan-m/ECC",
-  "summary": "ECC 是一个面向 AI 编码代理的性能优化框架，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直觉、记忆、安全与研究优先开发等能力，旨在提升代理 harness 的运行效率与可靠性。",
+  "summary": "ECC 是一个面向 AI 编程代理的性能优化框架，为 Claude Code、Codex、Opencode、Cursor 等代理工具提供技能（Skills）、本能（Instincts）、记忆、安全机制以及研究优先的开发流程。其技术亮点包括：以技能与本能双层抽象实现可复用的代理能力编排，通过持久化记忆系统在跨会话场景中保持上下文连续性，内置安全机制约束代理行为边界，并采用研究优先的开发流程以验证优化效果，从而提升代理执行效率与可靠性。",
   "tags": [
-    "AI Agent",
+    "AI 编程代理",
+    "代理框架",
     "Claude Code",
     "Codex",
     "Cursor",
     "性能优化",
     "记忆系统",
-    "安全",
+    "安全机制",
+    "技能编排",
     "开发工具"
   ],
   "score": 0.72
