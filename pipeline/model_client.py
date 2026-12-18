@@ -35,6 +35,13 @@ _PROVIDER_CONFIG = {
     "openai": ("OPENAI_API_KEY", OPENAI_BASE_URL, OPENAI_MODEL),
 }
 
+# 价格表：元 / 百万 tokens（输入 / 输出）
+_PRICES_CNY_PER_MILLION: dict[str, dict[str, float]] = {
+    "deepseek": {"input": 1.0, "output": 2.0},
+    "qwen": {"input": 4.0, "output": 12.0},
+    "openai": {"input": 150.0, "output": 600.0},
+}
+
 
 class ProviderError(RuntimeError):
     """LLM 调用失败（重试耗尽）。"""
@@ -47,24 +54,25 @@ class Provider:
     api_key: str
     base_url: str
     model: str
+    name: str = "openai"
 
 
 def _resolve_credentials(
     api_key: str | None,
-) -> tuple[str, str, str]:
-    """按优先级解析 API Key 及对应的默认 base_url 与 model。
+) -> tuple[str, str, str, str]:
+    """按优先级解析 API Key 及对应的 provider 名称、默认 base_url 与 model。
 
     Args:
         api_key: 显式传入的 API Key。
 
     Returns:
-        ``(api_key, default_base_url, default_model)`` 三元组。
+        ``(api_key, provider_name, default_base_url, default_model)`` 四元组。
 
     Raises:
         ValueError: 未找到任何 API Key 时抛出。
     """
     if api_key:
-        return api_key, DEFAULT_BASE_URL, DEFAULT_MODEL
+        return api_key, "openai", DEFAULT_BASE_URL, DEFAULT_MODEL
 
     provider = os.getenv("LLM_PROVIDER", "").strip().lower()
     if provider:
@@ -76,18 +84,18 @@ def _resolve_credentials(
         value = os.getenv(env_name)
         if not value:
             raise ValueError("LLM_PROVIDER=%s 需要设置 %s" % (provider, env_name))
-        return value, default_base, default_model
+        return value, provider, default_base, default_model
 
     candidates = (
-        ("LLM_API_KEY", DEFAULT_BASE_URL, DEFAULT_MODEL),
-        ("DEEPSEEK_API_KEY", DEEPSEEK_BASE_URL, DEEPSEEK_MODEL),
-        ("QWEN_API_KEY", QWEN_BASE_URL, QWEN_MODEL),
-        ("OPENAI_API_KEY", OPENAI_BASE_URL, OPENAI_MODEL),
+        ("openai", "LLM_API_KEY", DEFAULT_BASE_URL, DEFAULT_MODEL),
+        ("deepseek", "DEEPSEEK_API_KEY", DEEPSEEK_BASE_URL, DEEPSEEK_MODEL),
+        ("qwen", "QWEN_API_KEY", QWEN_BASE_URL, QWEN_MODEL),
+        ("openai", "OPENAI_API_KEY", OPENAI_BASE_URL, OPENAI_MODEL),
     )
-    for env_name, default_base, default_model in candidates:
+    for name, env_name, default_base, default_model in candidates:
         value = os.getenv(env_name)
         if value:
-            return value, default_base, default_model
+            return value, name, default_base, default_model
 
     raise ValueError(
         "缺少 API Key：请设置 LLM_API_KEY / DEEPSEEK_API_KEY / "
@@ -117,7 +125,7 @@ def create_provider(
     Raises:
         ValueError: 未提供 API Key 时抛出。
     """
-    key, default_base, default_model = _resolve_credentials(api_key)
+    key, provider_name, default_base, default_model = _resolve_credentials(api_key)
     resolved_base = (
         base_url
         or os.getenv("LLM_BASE_URL")
@@ -136,32 +144,124 @@ def create_provider(
         api_key=key,
         base_url=resolved_base.rstrip("/"),
         model=resolved_model,
+        name=provider_name,
     )
 
 
-def chat_with_retry(
-    provider: Provider,
-    messages: list[dict[str, str]],
+class CostTracker:
+    """追踪 LLM 调用的 token 消耗与估算成本。
+
+    Attributes:
+        _usage: 按 provider 聚合的用量统计，结构为
+            ``{provider: {"calls": int, "input_tokens": int, "output_tokens": int}}``。
+    """
+
+    def __init__(self) -> None:
+        self._usage: dict[str, dict[str, int]] = {}
+
+    def record(self, usage: dict, provider: str) -> None:
+        """记录一次 API 调用的 token 用量。
+
+        Args:
+            usage: API 返回的 usage 字典，需含 ``prompt_tokens`` 与
+                ``completion_tokens`` 字段。
+            provider: provider 名称（deepseek / qwen / openai）。
+        """
+        prompt = int(usage.get("prompt_tokens", 0))
+        completion = int(usage.get("completion_tokens", 0))
+        entry = self._usage.setdefault(
+            provider, {"calls": 0, "input_tokens": 0, "output_tokens": 0}
+        )
+        entry["calls"] += 1
+        entry["input_tokens"] += prompt
+        entry["output_tokens"] += completion
+
+    def estimated_cost(self, provider: str) -> float:
+        """返回指定 provider 的估算成本（元）。
+
+        Args:
+            provider: provider 名称。
+
+        Returns:
+            按价格表（元/百万 tokens）线性计算的估算成本，未记录或无价格
+            时返回 0.0。
+        """
+        entry = self._usage.get(provider)
+        prices = _PRICES_CNY_PER_MILLION.get(provider)
+        if not entry or not prices:
+            return 0.0
+        input_cost = entry["input_tokens"] / 1_000_000 * prices["input"]
+        output_cost = entry["output_tokens"] / 1_000_000 * prices["output"]
+        return input_cost + output_cost
+
+    def report(self, provider: str | None = None) -> None:
+        """输出成本报告（通过日志）。
+
+        Args:
+            provider: 只报告指定 provider；缺省报告全部 provider 及总成本。
+        """
+        if provider is not None:
+            self._log_entry(provider)
+            return
+        total = 0.0
+        for name in sorted(self._usage):
+            self._log_entry(name)
+            total += self.estimated_cost(name)
+        logger.info("成本报告：总计 %.6f 元", total)
+
+    def _log_entry(self, provider: str) -> None:
+        """输出单个 provider 的用量与成本日志。"""
+        entry = self._usage.get(provider)
+        if not entry:
+            return
+        logger.info(
+            "成本报告[%s]：%d 次调用，输入 %d tokens，输出 %d tokens，"
+            "估算成本 %.6f 元",
+            provider,
+            entry["calls"],
+            entry["input_tokens"],
+            entry["output_tokens"],
+            self.estimated_cost(provider),
+        )
+
+
+tracker = CostTracker()
+
+
+def chat(
+    prompt: str,
+    system: str = "",
+    provider: Provider | None = None,
+    max_retries: int = MAX_RETRIES,
     *,
     temperature: float = 0.2,
-    max_retries: int = MAX_RETRIES,
     timeout: float = 60.0,
-) -> str:
+) -> dict:
     """调用 LLM 聊天补全，失败时按指数退避重试。
 
     Args:
-        provider: :class:`Provider` 配置。
-        messages: 消息列表，每项含 ``role`` 与 ``content``。
-        temperature: 采样温度。
+        prompt: 用户提示词。
+        system: 系统提示词，非空时作为 system 消息加入。
+        provider: :class:`Provider` 配置，缺省时自动创建。
         max_retries: 最大重试次数。
+        temperature: 采样温度。
         timeout: 单次请求超时（秒）。
 
     Returns:
-        助手回复的文本内容。
+        字典，含 ``content``（助手回复文本）与 ``usage``（token 用量）。
 
     Raises:
         ProviderError: 重试耗尽后仍失败。
+        ValueError: 缺省 provider 且无可用 API Key 时抛出。
     """
+    if provider is None:
+        provider = create_provider()
+
+    messages: list[dict[str, str]] = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": prompt})
+
     url = f"{provider.base_url}/chat/completions"
     headers = {
         "Authorization": f"Bearer {provider.api_key}",
@@ -182,7 +282,10 @@ def chat_with_retry(
                 raise RuntimeError(f"HTTP {response.status_code}")
             response.raise_for_status()
             data = response.json()
-            return data["choices"][0]["message"]["content"].strip()
+            usage = data.get("usage") or {}
+            tracker.record(usage, provider.name)
+            content = data["choices"][0]["message"]["content"].strip()
+            return {"content": content, "usage": usage}
         except (
             httpx.HTTPError,
             KeyError,

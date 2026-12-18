@@ -26,7 +26,7 @@ from pathlib import Path
 
 import httpx
 
-from model_client import Provider, chat_with_retry, create_provider
+from model_client import Provider, chat, create_provider, tracker
 
 logger = logging.getLogger(__name__)
 
@@ -382,8 +382,8 @@ def _analyze_item(
         tags = item.topics[:3] if item.topics else ["llm"]
     else:
         prompt = _build_prompt(item)
-        response = chat_with_retry(provider, [{"role": "user", "content": prompt}])
-        result = _parse_analysis(response)
+        response = chat(prompt, provider=provider)
+        result = _parse_analysis(response["content"])
         summary = result.get("summary", item.summary or item.title)
         highlights = result.get("highlights", "")
         score = _coerce_score(result.get("relevance_score"))
@@ -592,6 +592,8 @@ def run_pipeline(
     analyzed = step_analyze(raw_items, dry_run)
     articles, skipped = step_organize(analyzed, ARTICLES_DIR, now)
     saved_paths = step_save(articles, ARTICLES_DIR, dry_run)
+    if not dry_run:
+        tracker.report()
     return {
         "collected": len(raw_items),
         "analyzed": len(analyzed),
