@@ -1,0 +1,13 @@
+{
+  "title": "ollama/ollama",
+  "url": "https://github.com/ollama/ollama",
+  "summary": "该内容为 Ollama 项目的简介，说明其可帮助用户快速上手运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等多种大语言模型，属于本地模型部署与运行工具的入口介绍。",
+  "tags": [
+    "Ollama",
+    "大语言模型",
+    "本地部署",
+    "模型运行",
+    "开源工具"
+  ],
+  "score": 0.72
+}

@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-18T09:34:31Z",
+  "items": [
+    {
+      "title": "affaan-m/ECC",
+      "source_url": "https://github.com/affaan-m/ECC",
+      "tags": [
+        "AI Agent",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "性能优化",
+        "记忆系统",
+        "安全",
+        "开发工具"
+      ]
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "tags": [
+        "Firecrawl",
+        "AI 智能体",
+        "知识基础设施",
+        "网页抓取",
+        "数据接入"
+      ]
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "tags": [
+        "AI Agent",
+        "代码生成",
+        "开发者工具",
+        "极简主义",
+        "提示词工程"
+      ]
+    },
+    {
+      "title": "ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama",
+      "tags": [
+        "Ollama",
+        "大语言模型",
+        "本地部署",
+        "模型运行",
+        "开源工具"
+      ]
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "tags": [
+        "AutoGPT",
+        "AI 智能体",
+        "开源项目",
+        "自托管",
+        "自动化工作流"
+      ]
+    },
+    {
+      "title": "f/prompts.chat",
+      "source_url": "https://github.com/f/prompts.chat",
+      "tags": [
+        "提示词工程",
+        "开源项目",
+        "自托管",
+        "ChatGPT",
+        "社区平台"
+      ]
+    },
+    {
+      "title": "huggingface/transformers",
+      "source_url": "https://github.com/huggingface/transformers",
+      "tags": [
+        "Transformers",
+        "Hugging Face",
+        "机器学习框架",
+        "多模态",
+        "模型训练",
+        "模型推理"
+      ]
+    },
+    {
+      "title": "langgenius/dify",
+      "source_url": "https://github.com/langgenius/dify",
+      "tags": [
+        "AI应用开发",
+        "Agentic工作流",
+        "RAG",
+        "开源平台",
+        "自托管部署",
+        "LLM工具链"
+      ]
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "source_url": "https://github.com/Graphify-Labs/graphify",
+      "tags": [
+        "知识图谱",
+        "代码解析",
+        "AST",
+        "AI 编程助手",
+        "Claude Code",
+        "Cursor",
+        "Codex",
+        "Gemini CLI",
+        "无向量存储"
+      ]
+    },
+    {
+      "title": "Snailclimb/JavaGuide",
+      "source_url": "https://github.com/Snailclimb/JavaGuide",
+      "tags": [
+        "Java",
+        "面试指南",
+        "后端开发",
+        "计算机基础",
+        "数据库",
+        "分布式系统",
+        "高并发",
+        "系统设计",
+        "AI应用开发",
+        "开源项目"
+      ]
+    },
+    {
+      "title": "TauricResearch/TradingAgents",
+      "source_url": "https://github.com/TauricResearch/TradingAgents",
+      "tags": [
+        "AI Agent",
+        "金融科技",
+        "多智能体",
+        "量化研究",
+        "开源项目"
+      ]
+    },
+    {
+      "title": "OpenHands/OpenHands",
+      "source_url": "https://github.com/OpenHands/OpenHands",
+      "tags": [
+        "AI 驱动开发",
+        "AI 编程助手",
+        "智能体",
+        "开源项目",
+        "软件开发自动化"
+      ]
+    },
+    {
+      "title": "koala73/worldmonitor",
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "tags": [
+        "开源项目",
+        "全球情报",
+        "实时仪表盘",
+        "REST API",
+        "MCP服务器",
+        "地缘政治",
+        "航运监控",
+        "市场数据",
+        "国家风险"
+      ]
+    },
+    {
+      "title": "datawhalechina/hello-agents",
+      "source_url": "https://github.com/datawhalechina/hello-agents",
+      "tags": [
+        "智能体",
+        "Agent",
+        "教程",
+        "开源项目",
+        "Datawhale",
+        "AI 学习"
+      ]
+    },
+    {
+      "title": "OpenMontageInc/OpenMontage",
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage",
+      "tags": [
+        "开源项目",
+        "AI视频生成",
+        "视频制作",
+        "智能体",
+        "自动化剪辑"
+      ]
+    },
+    {
+      "title": "lobehub/lobehub",
+      "source_url": "https://github.com/lobehub/lobehub",
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "团队协作",
+        "聊天集成",
+        "自主智能体"
+      ]
+    },
+    {
+      "title": "bytedance/deer-flow",
+      "source_url": "https://github.com/bytedance/deer-flow",
+      "tags": [
+        "开源项目",
+        "AI Agent",
+        "SuperAgent",
+        "字节跳动",
+        "长时程任务",
+        "沙箱",
+        "子代理",
+        "工具调用"
+      ]
+    },
+    {
+      "title": "unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "tags": [
+        "LLM",
+        "本地训练",
+        "扩散模型",
+        "GGUF",
+        "MLX",
+        "开源项目"
+      ]
+    },
+    {
+      "title": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "tags": [
+        "AI Agent",
+        "技能框架",
+        "软件开发方法论",
+        "Agentic Workflow",
+        "开源项目"
+      ]
+    },
+    {
+      "title": "n8n-io/n8n",
+      "source_url": "https://github.com/n8n-io/n8n",
+      "tags": [
+        "工作流自动化",
+        "AI",
+        "低代码",
+        "开源",
+        "集成平台"
+      ]
+    },
+    {
+      "title": "AUTOMATIC1111/stable-diffusion-webui",
+      "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "tags": [
+        "Stable Diffusion",
+        "AI绘画",
+        "Web UI",
+        "开源项目",
+        "图像生成"
+      ]
+    }
+  ]
+}

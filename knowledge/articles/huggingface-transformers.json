@@ -1,0 +1,14 @@
+{
+  "title": "huggingface/transformers",
+  "url": "https://github.com/huggingface/transformers",
+  "summary": "Hugging Face Transformers 是一个模型定义框架，支持文本、视觉、音频和多模态领域的最先进机器学习模型，可用于推理和训练。",
+  "tags": [
+    "Transformers",
+    "Hugging Face",
+    "机器学习框架",
+    "多模态",
+    "模型训练",
+    "模型推理"
+  ],
+  "score": 0.95
+}

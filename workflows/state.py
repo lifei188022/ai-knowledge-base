@@ -22,8 +22,8 @@ class KBState(TypedDict):
     sources: list[dict]
 
     # LLM 分析后的结构化结果。
-    # 每项 dict 格式：{"summary": str, "highlights": str,
-    #                 "relevance_score": int, "tags": list[str]}
+    # 每项 dict 格式：{"title": str, "url": str, "summary": str,
+    #                 "tags": list[str], "score": float（0-1）}
     analyses: list[dict]
 
     # 去重、校验后的标准知识条目。

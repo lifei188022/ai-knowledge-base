@@ -1,0 +1,13 @@
+{
+  "title": "AUTOMATIC1111/stable-diffusion-webui",
+  "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "summary": "AUTOMATIC1111/stable-diffusion-webui 是 Stable Diffusion 的 Web 用户界面项目，提供基于浏览器的图像生成操作界面，支持模型加载、提示词输入、参数调节及扩展插件等功能，是 AI 绘画领域广泛使用的开源工具。",
+  "tags": [
+    "Stable Diffusion",
+    "AI绘画",
+    "Web UI",
+    "开源项目",
+    "图像生成"
+  ],
+  "score": 0.9
+}

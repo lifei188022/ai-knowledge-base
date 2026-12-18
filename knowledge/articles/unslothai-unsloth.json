@@ -1,0 +1,14 @@
+{
+  "title": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "summary": "unslothai/unsloth 是一个用于在本地运行和训练大语言模型及扩散模型的开源项目，支持 GGUF、MLX 格式，并兼容 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等多种模型。",
+  "tags": [
+    "LLM",
+    "本地训练",
+    "扩散模型",
+    "GGUF",
+    "MLX",
+    "开源项目"
+  ],
+  "score": 0.82
+}
