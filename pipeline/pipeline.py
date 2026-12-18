@@ -8,6 +8,7 @@
     python pipeline/pipeline.py --sources github,rss --limit 20
     python pipeline/pipeline.py --sources github --limit 5
     python pipeline/pipeline.py --sources rss --limit 10
+    python pipeline/pipeline.py --sources github --limit 5 --provider deepseek
     python pipeline/pipeline.py --sources github --limit 5 --dry-run
     python pipeline/pipeline.py --verbose
 """
@@ -51,6 +52,7 @@ AI_FILTER_KEYWORDS = [
 
 VALID_STATUSES = frozenset({"draft", "review", "published", "archived"})
 VALID_SOURCES = frozenset({"github", "rss"})
+VALID_PROVIDERS = frozenset({"deepseek", "qwen", "openai"})
 
 ITEM_RE = re.compile(r"<item>(.*?)</item>", re.DOTALL | re.IGNORECASE)
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.DOTALL | re.IGNORECASE)
@@ -404,25 +406,26 @@ def _analyze_item(
 
 
 def step_analyze(
-    items: list[RawItem], dry_run: bool
+    items: list[RawItem], dry_run: bool, provider: str | None = None
 ) -> tuple[list[AnalyzedItem], str | None]:
     """Step 2：分析。调用 LLM 生成摘要、评分与标签。
 
     Args:
         items: 采集到的原始条目列表。
         dry_run: 干跑模式，跳过真实 LLM 调用。
+        provider: provider 名称（deepseek/qwen/openai），缺省时自动推断。
 
     Returns:
         ``(分析后的条目列表, provider 名称)``；干跑模式下 provider 名称为
         None。
 
     Raises:
-        ValueError: 非干跑模式且缺少 API Key。
+        ValueError: 非干跑模式且缺少 API Key 或 provider 非法。
     """
-    provider = None if dry_run else create_provider()
-    analyzed = [_analyze_item(item, provider, dry_run) for item in items]
+    provider_obj = None if dry_run else create_provider(provider=provider)
+    analyzed = [_analyze_item(item, provider_obj, dry_run) for item in items]
     logger.info("Step 2 分析完成，共 %d 条", len(analyzed))
-    return analyzed, None if provider is None else provider.name
+    return analyzed, None if provider_obj is None else provider_obj.name
 
 
 # ---- Step 3: 整理 ----
@@ -576,7 +579,10 @@ def step_save(
 # ---- 流水线编排 ----
 
 def run_pipeline(
-    sources: list[str], limit: int, dry_run: bool
+    sources: list[str],
+    limit: int,
+    dry_run: bool,
+    provider: str | None = None,
 ) -> dict[str, int]:
     """执行四步流水线。
 
@@ -584,13 +590,14 @@ def run_pipeline(
         sources: 采集源列表。
         limit: 每个源采集条数上限。
         dry_run: 干跑模式。
+        provider: provider 名称（deepseek/qwen/openai），缺省时自动推断。
 
     Returns:
         各步骤统计信息。
     """
     now = datetime.now(timezone.utc)
     raw_items = step_collect(sources, limit, dry_run)
-    analyzed, provider_name = step_analyze(raw_items, dry_run)
+    analyzed, provider_name = step_analyze(raw_items, dry_run, provider)
     articles, skipped = step_organize(analyzed, ARTICLES_DIR, now)
     saved_paths = step_save(articles, ARTICLES_DIR, dry_run)
     if not dry_run:
@@ -619,6 +626,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         type=int,
         default=20,
         help="每个源采集条数上限（默认 20）",
+    )
+    parser.add_argument(
+        "--provider",
+        default=None,
+        help="LLM provider：deepseek/qwen/openai（默认自动推断）",
     )
     parser.add_argument(
         "--dry-run",
@@ -656,8 +668,15 @@ def main(argv: list[str] | None = None) -> int:
         logger.error("--limit 必须 >= 1")
         return 2
 
+    provider = (args.provider or "").strip().lower() or None
+    if provider is not None and provider not in VALID_PROVIDERS:
+        logger.error(
+            "无效的 --provider: %s（可选值 deepseek,qwen,openai）", args.provider
+        )
+        return 2
+
     try:
-        stats = run_pipeline(sources, args.limit, args.dry_run)
+        stats = run_pipeline(sources, args.limit, args.dry_run, provider)
     except (httpx.HTTPError, ValueError, RuntimeError) as exc:
         logger.error("流水线执行失败: %s", exc)
         return 1

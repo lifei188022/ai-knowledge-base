@@ -1,6 +1,6 @@
 {
   "source": "hacker_news",
-  "collected_at": "2026-12-18T04:02:31Z",
+  "collected_at": "2026-12-18T04:29:44Z",
   "items": [
     {
       "source": "rss",
@@ -31,6 +31,26 @@
       "language": null,
       "topics": [],
       "published": "Thu, 17 Dec 2026 17:05:34 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Thu, 17 Dec 2026 14:24:41 +0000"
+    },
+    {
+      "source": "rss",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "summary": "Comments",
+      "stars": null,
+      "language": null,
+      "topics": [],
+      "published": "Thu, 17 Dec 2026 21:00:10 +0000"
     }
   ]
 }

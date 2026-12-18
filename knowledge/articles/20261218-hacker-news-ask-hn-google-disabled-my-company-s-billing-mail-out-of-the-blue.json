@@ -1,0 +1,19 @@
+{
+  "id": "20261218-hacker-news-0004",
+  "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50936177",
+  "summary": "用户反映Google无故停用其公司账单邮箱，引发对云服务账号风控与通知可靠性的讨论。",
+  "analysis": {
+    "highlights": "涉及Google账号风控误判、企业账单邮件中断及云服务通知可靠性问题",
+    "relevance_score": 3
+  },
+  "tags": [
+    "google",
+    "account-security",
+    "cloud-billing",
+    "hn-discussion"
+  ],
+  "status": "published",
+  "published_at": "Thu, 17 Dec 2026 14:24:41 +0000"
+}
