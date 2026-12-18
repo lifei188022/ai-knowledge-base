@@ -1,0 +1,44 @@
+# RSS 数据源配置
+# 每个源包含 name / url / category / enabled 字段。
+# enabled 控制该源是否参与采集；量过大或 RSS 可用性待确认的源默认关闭。
+
+sources:
+  - name: hacker_news_best
+    url: https://hnrss.org/best
+    category: 综合技术
+    enabled: true
+
+  - name: lobsters_ai_ml
+    url: https://lobste.rs/t/ai.rss
+    category: 综合技术
+    enabled: true
+
+  - name: arxiv_cs_ai
+    url: https://rss.arxiv.org/rss/cs.AI
+    category: AI 研究
+    enabled: false
+
+  - name: openai_blog
+    url: https://openai.com/news/rss.xml
+    category: 公司博客
+    enabled: true
+
+  - name: anthropic_research
+    url: https://www.anthropic.com/research/rss.xml
+    category: 公司博客
+    enabled: true
+
+  - name: huggingface_blog
+    url: https://huggingface.co/blog/feed.xml
+    category: 公司博客
+    enabled: true
+
+  - name: jiqizhixin
+    url: https://www.jiqizhixin.com/rss
+    category: 中文社区
+    enabled: false
+
+  - name: qbitai
+    url: https://www.qbitai.com/feed
+    category: 中文社区
+    enabled: false
