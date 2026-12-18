@@ -6,8 +6,10 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import os
+import re
 import time
 from dataclasses import dataclass
 
@@ -316,3 +318,51 @@ def chat(
             if attempt < max_retries:
                 time.sleep(RETRY_BACKOFF * (2 ** attempt))
     raise ProviderError(f"LLM 调用失败: {last_error}") from last_error
+
+
+def chat_json(
+    prompt: str,
+    system: str = "",
+    provider: Provider | None = None,
+    max_retries: int = MAX_RETRIES,
+    *,
+    temperature: float = 0.2,
+    timeout: float = 60.0,
+) -> dict:
+    """调用 LLM 并要求其返回 JSON，解析为字典。
+
+    Args:
+        prompt: 用户提示词。
+        system: 系统提示词，非空时作为 system 消息加入。
+        provider: :class:`Provider` 配置，缺省时自动创建。
+        max_retries: 最大重试次数。
+        temperature: 采样温度。
+        timeout: 单次请求超时（秒）。
+
+    Returns:
+        解析后的 JSON 字典。
+
+    Raises:
+        ProviderError: 重试耗尽后仍失败。
+        ValueError: 返回内容无法解析为 JSON 时抛出。
+    """
+    full_prompt = (
+        prompt + "\n\n请严格输出 JSON（不要 markdown 代码块、不要多余文字）。"
+    )
+    result = chat(
+        full_prompt,
+        system=system,
+        provider=provider,
+        max_retries=max_retries,
+        temperature=temperature,
+        timeout=timeout,
+    )
+    text = result["content"]
+    cleaned = re.sub(r"```(?:json)?", "", text).strip()
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", cleaned, re.DOTALL)
+        if match:
+            return json.loads(match.group())
+        raise ValueError(f"无法解析 LLM 返回的 JSON: {text}") from None
